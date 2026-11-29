@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 01:43:11 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:48:13 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【11月30日】OpenAI対Apple全面戦争＆数学界をAIが包囲</title>
+      <description>今日はOpenAIがAppleを逆提訴したニュースを、企業秘密の争いからサプライチェーンへの圧力まで詳しく解説します。さらに、Android版ChatGPTで見つかった通話・SMS操作や画面読み取り機能、AIが生成した700編の論文をきっかけに英国王立協会で開かれた数学者の緊急会議も取り上げます。GPT-6.2の利用上限問題と品質低下への不満、ChatGPT広告の拡大、Agent Builderの終了、インド市場の規制の壁、Custom GPTsのエラー、GPT対Claudeのベンチマーク比較まで、全13本をお届けします。</description>
+      <itunes:summary>今日はOpenAIがAppleを逆提訴したニュースを、企業秘密の争いからサプライチェーンへの圧力まで詳しく解説します。さらに、Android版ChatGPTで見つかった通話・SMS操作や画面読み取り機能、AIが生成した700編の論文をきっかけに英国王立協会で開かれた数学者の緊急会議も取り上げます。GPT-6.2の利用上限問題と品質低下への不満、ChatGPT広告の拡大、Agent Builderの終了、インド市場の規制の壁、Custom GPTsのエラー、GPT対Claudeのベンチマーク比較まで、全13本をお届けします。</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 01:48:05 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261130-20261130</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1r4NToypD__Zw93IW0_QvNjV6GVcG4F0b" length="30585069" type="audio/mpeg"/>
+      <itunes:duration>01:02:34</itunes:duration>
+      <itunes:episode>240</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【11月29日】OpenAIがAppleを逆提訴！GPT-6.2利用枠問題とAI摩擦の最前線</title>
       <description>今日はChatGPTを手がけるOpenAI特集です。Appleとの企業秘密を巡る法廷闘争への逆提訴、GPT-6.2の課金バグ修正で利用上限に40%早く到達する問題、ドイツの消費者団体による解約障壁訴訟、Amazonが決済をブロックするAIショッピングエージェント問題など全13本を解説します。LenovoのPCへのChatGPTプリインストール、企業向けの秘匿推論、Androidでの電話操作機能の発見、11月21日の大規模障害の原因も取り上げます。急拡大するOpenAIと、既存の企業や法制度との間で起きている摩擦の実態を分かりやすくお届けします！</description>
