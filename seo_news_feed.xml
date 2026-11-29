@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 01:39:41 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:46:35 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【11月30日】Google上位87%がAI回答に出ない？AI検索激変とAIエージェント商戦</title>
+      <description>今日は、Googleで1ページ目に表示されている企業の約87%がAI回答に引用されていないという調査結果から始まり、Redditの検索流入25%減、BingのAI検索で広告とAIの回答の境目が見えにくくなった問題、ブラックフライデーのAIエージェントによるアクセス150倍などを取り上げます。さらにケニアのAI決済規制、PerplexityのAIブラウザ「Comet」をめぐる集団訴訟、ChatGPTの企業向け新機能まで、SEOと広告に関する20本のニュースを、専門用語をかみ砕いて解説します。</description>
+      <itunes:summary>今日は、Googleで1ページ目に表示されている企業の約87%がAI回答に引用されていないという調査結果から始まり、Redditの検索流入25%減、BingのAI検索で広告とAIの回答の境目が見えにくくなった問題、ブラックフライデーのAIエージェントによるアクセス150倍などを取り上げます。さらにケニアのAI決済規制、PerplexityのAIブラウザ「Comet」をめぐる集団訴訟、ChatGPTの企業向け新機能まで、SEOと広告に関する20本のニュースを、専門用語をかみ砕いて解説します。</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 01:46:31 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261130-20261130</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1vaOatQnO5KM0qmUHuqa1UCwRWSbQPHeI" length="34890069" type="audio/mpeg"/>
+      <itunes:duration>01:11:11</itunes:duration>
+      <itunes:episode>196</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【11月29日】Google「404は放置でOK」＆量産型ページ一掃の衝撃</title>
       <description>今回はGoogleが公式ドキュメントを更新し、「404エラーは基本的に放置して構わない」と明文化したニュースからお届けします。404と410の使い分けや、サイトマップの誤解も解説します。さらに11月のコアアップデートで大打撃を受けた「量産型の類似ページ」の実態、ローカルパックで「レビューなし」と誤表示されるバグも紹介。AI OverviewsによるクリックT率約25%低下の調査、AI Modeの画像10枚添付、IABが指摘した広告の成果帰属の問題、Bing AI Modeの広告事情まで、AI時代の検索とマーケティングの大転換をまとめて解説します！</description>
