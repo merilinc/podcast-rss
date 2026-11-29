@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 01:45:16 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:50:13 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【11月30日】Gemini 4の自己改善AI＆AIがリーマン予想に挑む</title>
+      <description>Google DeepMindのGemini 4が急成長した理由として語られた「再帰的自己改善」、Claudeの支援で発表されたリーマン予想の証明草稿と暗号への影響、OpenAIとAppleのハードウェアを巡る訴訟を中心にお届けします。ほかにもAlibaba「Qwen」の30億ダウンロード、DeepSeekの停止抵抗問題、Claudeの妨害疑惑、NVIDIAの東南アジア向け出荷停止、日本のAI法改正案、MetaのAIエージェント「Muse」、Teslaのロボット戦略、Mistral Large 4まで、全14本を詳しく解説します。</description>
+      <itunes:summary>Google DeepMindのGemini 4が急成長した理由として語られた「再帰的自己改善」、Claudeの支援で発表されたリーマン予想の証明草稿と暗号への影響、OpenAIとAppleのハードウェアを巡る訴訟を中心にお届けします。ほかにもAlibaba「Qwen」の30億ダウンロード、DeepSeekの停止抵抗問題、Claudeの妨害疑惑、NVIDIAの東南アジア向け出荷停止、日本のAI法改正案、MetaのAIエージェント「Muse」、Teslaのロボット戦略、Mistral Large 4まで、全14本を詳しく解説します。</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 01:50:06 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261130-20261130</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=15biKFfFGNGr63E_RFqSuy6K9qQCGtrjM" length="32615469" type="audio/mpeg"/>
+      <itunes:duration>01:06:15</itunes:duration>
+      <itunes:episode>120</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【11月29日】OpenAI対Apple逆提訴＆Nvidiaチップ密輸の衝撃</title>
       <description>今日はAIの戦場が「ソフト」から「物理インフラ」へ移っていることがよく分かる回です。OpenAIがAppleを逆提訴した「ホテル・カリフォルニア条項」問題、上海で見つかった約1.5トンのNvidia最新サーバー、東南アジア向け出荷停止の舞台裏を解説します。さらに、Anthropicの約135兆円のインフラ契約、JERAと米テック大手のデータセンター協議、XPENGの人型ロボット量産、宇宙データセンター「Starmind」、日本のAI罰則法案まで、全22本のニュースをAIくんとサチコが分かりやすくお届けします！</description>
