@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 01:46:35 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:45:48 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月1日】Google検索が&quot;AI秘書&quot;に！？SEO激変の13ニュース</title>
+      <description>検索の世界が大きく変わりつつあります。Googleは2027年に検索を「パーソナル・ナレッジ・エージェント」、つまりあなた専属のAI秘書のような存在へ進化させる計画を進めています。今回は、Search ConsoleへのAIクリックデータ追加、Ahrefsの新指標「DR4」、異例のコアアップデート事前告知、WordPressのシェア急落、Pinterestの「AIダイヤル」、Salesforce CEOの「Goodbye SEO」発言など、SEOとデジタルマーケティングの13本のニュースをお届けします。専門用語もサチコと一緒にやさしく解説するので、Web担当者の方も、初めての方も楽しく聴けます！</description>
+      <itunes:summary>検索の世界が大きく変わりつつあります。Googleは2027年に検索を「パーソナル・ナレッジ・エージェント」、つまりあなた専属のAI秘書のような存在へ進化させる計画を進めています。今回は、Search ConsoleへのAIクリックデータ追加、Ahrefsの新指標「DR4」、異例のコアアップデート事前告知、WordPressのシェア急落、Pinterestの「AIダイヤル」、Salesforce CEOの「Goodbye SEO」発言など、SEOとデジタルマーケティングの13本のニュースをお届けします。専門用語もサチコと一緒にやさしく解説するので、Web担当者の方も、初めての方も楽しく聴けます！</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 01:45:45 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261201-20261201</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1HoDvHh_vxvcC97EKWfVyA_yqbQ1IPT-H" length="28480869" type="audio/mpeg"/>
+      <itunes:duration>57:52</itunes:duration>
+      <itunes:episode>197</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【11月30日】Google上位87%がAI回答に出ない？AI検索激変とAIエージェント商戦</title>
       <description>今日は、Googleで1ページ目に表示されている企業の約87%がAI回答に引用されていないという調査結果から始まり、Redditの検索流入25%減、BingのAI検索で広告とAIの回答の境目が見えにくくなった問題、ブラックフライデーのAIエージェントによるアクセス150倍などを取り上げます。さらにケニアのAI決済規制、PerplexityのAIブラウザ「Comet」をめぐる集団訴訟、ChatGPTの企業向け新機能まで、SEOと広告に関する20本のニュースを、専門用語をかみ砕いて解説します。</description>
