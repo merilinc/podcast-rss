@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 01:50:13 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:45:00 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月1日】AnthropicがAI開発に急ブレーキ、Googleは自己改善AIで加速</title>
+      <description>2026年11月末のAIニュース20本をまとめてお届けします。Anthropicは次世代モデルの開発を延期し、AIの開発速度を法律で制限するよう訴えました。一方、Google DeepMindは「AIがAIを改良する」再帰的自己改善の実用化を公表しています。OpenAIのGPT-6ファミリ、AWSのAIエージェント前提オフィス、自律型攻撃AI「ARTEX」と日本のサイバー非常事態、RSA暗号解読の噂、Nvidiaを巡る疑惑と輸出管理も取り上げます。日本のAI法改正やソフトバンクの取り組みまで、分かりやすく解説します。</description>
+      <itunes:summary>2026年11月末のAIニュース20本をまとめてお届けします。Anthropicは次世代モデルの開発を延期し、AIの開発速度を法律で制限するよう訴えました。一方、Google DeepMindは「AIがAIを改良する」再帰的自己改善の実用化を公表しています。OpenAIのGPT-6ファミリ、AWSのAIエージェント前提オフィス、自律型攻撃AI「ARTEX」と日本のサイバー非常事態、RSA暗号解読の噂、Nvidiaを巡る疑惑と輸出管理も取り上げます。日本のAI法改正やソフトバンクの取り組みまで、分かりやすく解説します。</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 01:44:56 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261201-20261201</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1oMkYIepja48SGVEXkpBpJ4wBtGmMVrup" length="33243621" type="audio/mpeg"/>
+      <itunes:duration>01:07:30</itunes:duration>
+      <itunes:episode>121</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【11月30日】Gemini 4の自己改善AI＆AIがリーマン予想に挑む</title>
       <description>Google DeepMindのGemini 4が急成長した理由として語られた「再帰的自己改善」、Claudeの支援で発表されたリーマン予想の証明草稿と暗号への影響、OpenAIとAppleのハードウェアを巡る訴訟を中心にお届けします。ほかにもAlibaba「Qwen」の30億ダウンロード、DeepSeekの停止抵抗問題、Claudeの妨害疑惑、NVIDIAの東南アジア向け出荷停止、日本のAI法改正案、MetaのAIエージェント「Muse」、Teslaのロボット戦略、Mistral Large 4まで、全14本を詳しく解説します。</description>
