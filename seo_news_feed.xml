@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 01:45:48 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:04:15 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月2日】Google検索が激変！英国規制とAI時代のSEO新常識</title>
+      <description>Google検索が「調べる場所」から「代わりにやってくれるAIエージェント」へ進化しつつあります。今日は、英国の規制当局CMAの圧力を受けてGoogleが打ち出した透明化策を中心に、コアアップデートの初の事前告知、順位下落を報告できるフィードバック機能、Search Consoleの新指標「AIクエリグループ」「AIインプレッションシェア」を解説します。さらにAI学習のオプトアウト、お気に入り機能、Discoverの変化、PMaxの画像自動抽出、広告代理店の審査強化まで、全17本をまとめてお届けします。</description>
+      <itunes:summary>Google検索が「調べる場所」から「代わりにやってくれるAIエージェント」へ進化しつつあります。今日は、英国の規制当局CMAの圧力を受けてGoogleが打ち出した透明化策を中心に、コアアップデートの初の事前告知、順位下落を報告できるフィードバック機能、Search Consoleの新指標「AIクエリグループ」「AIインプレッションシェア」を解説します。さらにAI学習のオプトアウト、お気に入り機能、Discoverの変化、PMaxの画像自動抽出、広告代理店の審査強化まで、全17本をまとめてお届けします。</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 02:04:10 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261202-20261202</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1FuA8DhpOziWbHK1slCRw5ALHw0PlmzBp" length="26127717" type="audio/mpeg"/>
+      <itunes:duration>53:20</itunes:duration>
+      <itunes:episode>198</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月1日】Google検索が&quot;AI秘書&quot;に！？SEO激変の13ニュース</title>
       <description>検索の世界が大きく変わりつつあります。Googleは2027年に検索を「パーソナル・ナレッジ・エージェント」、つまりあなた専属のAI秘書のような存在へ進化させる計画を進めています。今回は、Search ConsoleへのAIクリックデータ追加、Ahrefsの新指標「DR4」、異例のコアアップデート事前告知、WordPressのシェア急落、Pinterestの「AIダイヤル」、Salesforce CEOの「Goodbye SEO」発言など、SEOとデジタルマーケティングの13本のニュースをお届けします。専門用語もサチコと一緒にやさしく解説するので、Web担当者の方も、初めての方も楽しく聴けます！</description>
