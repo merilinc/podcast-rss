@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 01:42:58 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:09:31 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月2日】OpenAI資金調達難航とChatGPT4周年の光と影</title>
+      <description>ChatGPTが誕生から4周年を迎え、週間ユーザーは12億人を突破しました。その一方で、OpenAIは資金調達に苦戦し、評価額を1.25兆ドルへ引き下げています。背景にあるのは、ライバルAnthropicの記録的なIPOです。さらに、利用枠の統合への反発、大規模障害と異例の「グローバルリセット」、Appleとの訴訟合戦、超知能の進化制限の提言も取り上げます。GPT-6.2が200年前のスケッチブックの謎を解いた話、中国製動画AIのChatGPT進出まで、全18本を徹底解説します！</description>
+      <itunes:summary>ChatGPTが誕生から4周年を迎え、週間ユーザーは12億人を突破しました。その一方で、OpenAIは資金調達に苦戦し、評価額を1.25兆ドルへ引き下げています。背景にあるのは、ライバルAnthropicの記録的なIPOです。さらに、利用枠の統合への反発、大規模障害と異例の「グローバルリセット」、Appleとの訴訟合戦、超知能の進化制限の提言も取り上げます。GPT-6.2が200年前のスケッチブックの謎を解いた話、中国製動画AIのChatGPT進出まで、全18本を徹底解説します！</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 02:09:26 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261202-20261202</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1PzdHAI8k31c6btEm2utOdlY63rawCp7_" length="30755853" type="audio/mpeg"/>
+      <itunes:duration>01:02:41</itunes:duration>
+      <itunes:episode>242</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月1日】OpenAIがAppleを反訴＆ChatGPT4周年で12億人突破</title>
       <description>今日はChatGPT特集です。OpenAIがAppleを「営業秘密の窃盗」と「サプライチェーン妨害」で反訴した注目の裁判から、公開4周年で週間ユーザー12億人に到達したChatGPTの現在地まで詳しく解説します。全会話の15%が「人生相談」というNYTの報道、開発者向け「Agent Builder」の突然の終了、12月1日から始まる利用枠のトークン統合、インドの著作権裁判、Android版の深いOS統合、そしてWork・Codexの障害まで、全8トピックをお届けします。</description>
