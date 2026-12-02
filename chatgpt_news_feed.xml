@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 02:09:31 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:07:08 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月3日】OpenAI年4.5兆円の大赤字とApple提訴の衝撃</title>
+      <description>今日はOpenAI特集！年間450億ドルという前代未聞の支出と100億ドルの赤字、親会社の財団が全米最大の慈善団体になったニュース、Appleによる481件の企業秘密不正取得の提訴拡大、AWSとの提携深化と「GPT-6 Cyber」の登場を深掘りします。さらにChatGPTの55分間障害と利用枠の一斉リセット、大学進学支援「College Planner」、映画検索機能、ギフトカード販売、自律エージェント「Dots」への広告導入の可能性、そしてアルトマン氏らの超知能ガバナンス声明まで、全12本を一気にお届けします！</description>
+      <itunes:summary>今日はOpenAI特集！年間450億ドルという前代未聞の支出と100億ドルの赤字、親会社の財団が全米最大の慈善団体になったニュース、Appleによる481件の企業秘密不正取得の提訴拡大、AWSとの提携深化と「GPT-6 Cyber」の登場を深掘りします。さらにChatGPTの55分間障害と利用枠の一斉リセット、大学進学支援「College Planner」、映画検索機能、ギフトカード販売、自律エージェント「Dots」への広告導入の可能性、そしてアルトマン氏らの超知能ガバナンス声明まで、全12本を一気にお届けします！</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 02:07:04 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261203-20261203</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1T5iA6oN_nmFGMhC2qwClXHc1YFBPdDCD" length="27420765" type="audio/mpeg"/>
+      <itunes:duration>55:37</itunes:duration>
+      <itunes:episode>243</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月2日】OpenAI資金調達難航とChatGPT4周年の光と影</title>
       <description>ChatGPTが誕生から4周年を迎え、週間ユーザーは12億人を突破しました。その一方で、OpenAIは資金調達に苦戦し、評価額を1.25兆ドルへ引き下げています。背景にあるのは、ライバルAnthropicの記録的なIPOです。さらに、利用枠の統合への反発、大規模障害と異例の「グローバルリセット」、Appleとの訴訟合戦、超知能の進化制限の提言も取り上げます。GPT-6.2が200年前のスケッチブックの謎を解いた話、中国製動画AIのChatGPT進出まで、全18本を徹底解説します！</description>
