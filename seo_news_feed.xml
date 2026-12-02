@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 02:04:15 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:12:00 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月3日】AI検索でCVR2倍！Meta広告逆転とSEO大転換</title>
+      <description>今日は「AI時代の検索とマーケティング」を特集します。Shopifyの大規模データでわかったのは、AI検索経由の訪問者が約2倍の確率で購入しているという事実です。一方で、ブランド名が消えてしまう「ゴースト引用」や、サイトによって最大53倍も開くクリック率の格差といった深刻な課題も見えてきました。さらに、Metaの広告売上がGoogleを初めて逆転する予測、AIエージェントによるトラフィックの急増、Search Consoleの大型アップデート、検索内決済の拡大、Search profilesの世界展開まで、全17本のニュースをわかりやすく解説します！</description>
+      <itunes:summary>今日は「AI時代の検索とマーケティング」を特集します。Shopifyの大規模データでわかったのは、AI検索経由の訪問者が約2倍の確率で購入しているという事実です。一方で、ブランド名が消えてしまう「ゴースト引用」や、サイトによって最大53倍も開くクリック率の格差といった深刻な課題も見えてきました。さらに、Metaの広告売上がGoogleを初めて逆転する予測、AIエージェントによるトラフィックの急増、Search Consoleの大型アップデート、検索内決済の拡大、Search profilesの世界展開まで、全17本のニュースをわかりやすく解説します！</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 02:11:55 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261203-20261203</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1VlG6LtWChRkqb0xpnR6N-t2iv7UBE0z2" length="29411133" type="audio/mpeg"/>
+      <itunes:duration>01:00:06</itunes:duration>
+      <itunes:episode>199</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月2日】Google検索が激変！英国規制とAI時代のSEO新常識</title>
       <description>Google検索が「調べる場所」から「代わりにやってくれるAIエージェント」へ進化しつつあります。今日は、英国の規制当局CMAの圧力を受けてGoogleが打ち出した透明化策を中心に、コアアップデートの初の事前告知、順位下落を報告できるフィードバック機能、Search Consoleの新指標「AIクエリグループ」「AIインプレッションシェア」を解説します。さらにAI学習のオプトアウト、お気に入り機能、Discoverの変化、PMaxの画像自動抽出、広告代理店の審査強化まで、全17本をまとめてお届けします。</description>
