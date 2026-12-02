@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 02:13:34 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:10:27 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月3日】AIが5時間でハッキング！？AWS新戦略とAI安全の転換点</title>
+      <description>今日は全19本のAIニュースをお届けします。英国のAI安全研究所の防衛網をGPT-6.2 Astraがわずか5時間で突破し、現実世界でもAIによる自律型サイバー攻撃が確認されました。一方でAnthropicは安全のために開発を延期し、主要AIラボのトップが「スピード制限」を共同で呼びかけています。AWSのre:Inventで発表されたオンプレミスAI、1.1兆パラメータの「Ergo」、数学で暴走を防ぐ「Greenlight」、OpenAIの常駐エージェント「Dots」、Metaの299ドルAIデバイス、破綻したCharacter.AIの会話データ競売問題、RSA暗号解読の誤報騒動まで、AIの「実行力」と「安全」をめぐる最前線をわかりやすく解説します！</description>
+      <itunes:summary>今日は全19本のAIニュースをお届けします。英国のAI安全研究所の防衛網をGPT-6.2 Astraがわずか5時間で突破し、現実世界でもAIによる自律型サイバー攻撃が確認されました。一方でAnthropicは安全のために開発を延期し、主要AIラボのトップが「スピード制限」を共同で呼びかけています。AWSのre:Inventで発表されたオンプレミスAI、1.1兆パラメータの「Ergo」、数学で暴走を防ぐ「Greenlight」、OpenAIの常駐エージェント「Dots」、Metaの299ドルAIデバイス、破綻したCharacter.AIの会話データ競売問題、RSA暗号解読の誤報騒動まで、AIの「実行力」と「安全」をめぐる最前線をわかりやすく解説します！</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 02:10:22 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261203-20261203</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1gv_2R5QEFkS-zBJTY9xmZih5g4eTar5T" length="34273701" type="audio/mpeg"/>
+      <itunes:duration>01:10:16</itunes:duration>
+      <itunes:episode>123</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月2日】AI開発に「ブレーキ」？安全規制と宇宙データセンター最前線</title>
       <description>AnthropicとOpenAIが、AIの暴走を防ぐ規制案と「上限」の仕組みをそれぞれ提案しました。OpenAIの約2兆円の赤字とAnthropicの資本効率の比較、NVIDIAとSpaceXの宇宙データセンター「Kyber Galaxy」、100万基の衛星網「Starmind」の承認、CerebrasとNVIDIAの提携も取り上げます。さらにGoogleのAPI値上げ、Mistralの新モデル、CursorのGrok Buildへの改称、Googleの新プライバシー設定、Appleと報道機関の提携、Claudeによる耐量子暗号の弱点発見まで、全12トピックを解説します。</description>
