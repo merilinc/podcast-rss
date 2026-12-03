@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 02:10:27 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:57:13 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月4日】AIがハッキング試験を完全突破！規制論争とテック巨人の新戦略</title>
+      <description>今日は盛りだくさんの13本です。英国のAI安全研究所が5ヶ月かけて作った最難関のハッキングテストを「GPT-6.2 Astra」がわずか5時間で突破したニュースと、テック大手8社による「耐量子暗号」への移行を求める緊急声明を詳しく解説します。さらに、サンダース議員によるAI「国家非常事態」宣言、細胞の薬への反応を予測する「CellGemma」、OpenAIとSpaceXの和解、Instagramの新しいAIラベル規制、ジェフ・ディーン氏の新会社による1800億円の資金調達、Claudeのオンプレミス提供、Amazonの独自モデル「Ergo」まで、AI業界の「今」を丸ごとお届けします！</description>
+      <itunes:summary>今日は盛りだくさんの13本です。英国のAI安全研究所が5ヶ月かけて作った最難関のハッキングテストを「GPT-6.2 Astra」がわずか5時間で突破したニュースと、テック大手8社による「耐量子暗号」への移行を求める緊急声明を詳しく解説します。さらに、サンダース議員によるAI「国家非常事態」宣言、細胞の薬への反応を予測する「CellGemma」、OpenAIとSpaceXの和解、Instagramの新しいAIラベル規制、ジェフ・ディーン氏の新会社による1800億円の資金調達、Claudeのオンプレミス提供、Amazonの独自モデル「Ergo」まで、AI業界の「今」を丸ごとお届けします！</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 01:57:09 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261204-20261204</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1Sz6DZYmu93iUTwXuQGbs7RqJriKAzEME" length="26914749" type="audio/mpeg"/>
+      <itunes:duration>55:24</itunes:duration>
+      <itunes:episode>124</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月3日】AIが5時間でハッキング！？AWS新戦略とAI安全の転換点</title>
       <description>今日は全19本のAIニュースをお届けします。英国のAI安全研究所の防衛網をGPT-6.2 Astraがわずか5時間で突破し、現実世界でもAIによる自律型サイバー攻撃が確認されました。一方でAnthropicは安全のために開発を延期し、主要AIラボのトップが「スピード制限」を共同で呼びかけています。AWSのre:Inventで発表されたオンプレミスAI、1.1兆パラメータの「Ergo」、数学で暴走を防ぐ「Greenlight」、OpenAIの常駐エージェント「Dots」、Metaの299ドルAIデバイス、破綻したCharacter.AIの会話データ競売問題、RSA暗号解読の誤報騒動まで、AIの「実行力」と「安全」をめぐる最前線をわかりやすく解説します！</description>
