@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 02:07:08 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:52:38 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月4日】ChatGPT推論需要3.5倍！買い物AI化と課金トラブルの舞台裏</title>
+      <description>ビジネスの現場で「じっくり考えるAI」の利用が7ヶ月で3.5倍に急増しました。今日はChatGPTの最新動向を4本まとめてお届けします。PC GamerやTechRadarを運営する英Future社との提携更新でOpenAIが確保しようとしている「質の高い情報」とは何か。映画の上映時間検索やギフトカード購入、ティーン向け進路支援「College Planner」から見える「AIで買い物まで完結する時代」の姿。そしてGPT-6.2の課金バグに伴う利用枠リセットと障害の裏側。AIの急成長が生んだ光と影を、メリルのエンジニアAIくんがわかりやすく解説します！</description>
+      <itunes:summary>ビジネスの現場で「じっくり考えるAI」の利用が7ヶ月で3.5倍に急増しました。今日はChatGPTの最新動向を4本まとめてお届けします。PC GamerやTechRadarを運営する英Future社との提携更新でOpenAIが確保しようとしている「質の高い情報」とは何か。映画の上映時間検索やギフトカード購入、ティーン向け進路支援「College Planner」から見える「AIで買い物まで完結する時代」の姿。そしてGPT-6.2の課金バグに伴う利用枠リセットと障害の裏側。AIの急成長が生んだ光と影を、メリルのエンジニアAIくんがわかりやすく解説します！</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 01:52:33 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261204-20261204</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1RekMBy_IDYAQwBa-GqhUiE77Rlc-mM9-" length="21300549" type="audio/mpeg"/>
+      <itunes:duration>43:40</itunes:duration>
+      <itunes:episode>244</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月3日】OpenAI年4.5兆円の大赤字とApple提訴の衝撃</title>
       <description>今日はOpenAI特集！年間450億ドルという前代未聞の支出と100億ドルの赤字、親会社の財団が全米最大の慈善団体になったニュース、Appleによる481件の企業秘密不正取得の提訴拡大、AWSとの提携深化と「GPT-6 Cyber」の登場を深掘りします。さらにChatGPTの55分間障害と利用枠の一斉リセット、大学進学支援「College Planner」、映画検索機能、ギフトカード販売、自律エージェント「Dots」への広告導入の可能性、そしてアルトマン氏らの超知能ガバナンス声明まで、全12本を一気にお届けします！</description>
