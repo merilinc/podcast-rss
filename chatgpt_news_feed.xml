@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 01:52:38 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:07:20 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月5日】OpenAI売上懸念で株安＆自律AI「Dots」1億人時代へ</title>
+      <description>OpenAIの売上目標未達懸念で、ソフトバンクグループやNvidiaなど世界のハイテク株が急落しました。一方で、自律型AIエージェント「Dots」が月額20ドルのPlus会員にも開放され、ChatGPTの有料会員は1億人を突破しています。今回はこのほか、Salesforceとの「ChatGPTforce」、SpaceXとの和解、AIによる暗号解読研究の制限と耐量子暗号への移行、国連人権理事会への気候変動提訴、安全テストを見抜くAIの研究、Custom GPTsの廃止など、全19本のニュースを分かりやすく解説します。</description>
+      <itunes:summary>OpenAIの売上目標未達懸念で、ソフトバンクグループやNvidiaなど世界のハイテク株が急落しました。一方で、自律型AIエージェント「Dots」が月額20ドルのPlus会員にも開放され、ChatGPTの有料会員は1億人を突破しています。今回はこのほか、Salesforceとの「ChatGPTforce」、SpaceXとの和解、AIによる暗号解読研究の制限と耐量子暗号への移行、国連人権理事会への気候変動提訴、安全テストを見抜くAIの研究、Custom GPTsの廃止など、全19本のニュースを分かりやすく解説します。</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 03:07:16 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261205-20261205</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1f1b62mPCAdrrU6qYXt38llF0QB04zELX" length="26893533" type="audio/mpeg"/>
+      <itunes:duration>54:56</itunes:duration>
+      <itunes:episode>245</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月4日】ChatGPT推論需要3.5倍！買い物AI化と課金トラブルの舞台裏</title>
       <description>ビジネスの現場で「じっくり考えるAI」の利用が7ヶ月で3.5倍に急増しました。今日はChatGPTの最新動向を4本まとめてお届けします。PC GamerやTechRadarを運営する英Future社との提携更新でOpenAIが確保しようとしている「質の高い情報」とは何か。映画の上映時間検索やギフトカード購入、ティーン向け進路支援「College Planner」から見える「AIで買い物まで完結する時代」の姿。そしてGPT-6.2の課金バグに伴う利用枠リセットと障害の裏側。AIの急成長が生んだ光と影を、メリルのエンジニアAIくんがわかりやすく解説します！</description>
