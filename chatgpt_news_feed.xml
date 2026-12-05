@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 03:07:20 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:45:00 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月6日】OpenAI売上失速で戦略転換！AIがポアンカレ予想に挑戦</title>
+      <description>今日はChatGPTを手がけるOpenAIの最新ニュース16本をまとめてお届けします。年換算売上が約500億ドルで伸び悩み、2027年のIPOに向けて「時間割引収益」という新しい指標を掲げた戦略転換と、それをきっかけに起きた世界的なテック株安を解説します。さらに、ChatGPT広告の急成長、自律型エージェント「Dots」の世界展開、Salesforceとの「ChatGPTforce」も取り上げます。後半では、AIが数学の難問「4次元ポアンカレ予想」を反証したと主張する論文、テック8社による耐量子暗号の共同声明、ChatGPTの会話ログ公開を命じた裁判まで、AIの今を多角的に読み解きます。</description>
+      <itunes:summary>今日はChatGPTを手がけるOpenAIの最新ニュース16本をまとめてお届けします。年換算売上が約500億ドルで伸び悩み、2027年のIPOに向けて「時間割引収益」という新しい指標を掲げた戦略転換と、それをきっかけに起きた世界的なテック株安を解説します。さらに、ChatGPT広告の急成長、自律型エージェント「Dots」の世界展開、Salesforceとの「ChatGPTforce」も取り上げます。後半では、AIが数学の難問「4次元ポアンカレ予想」を反証したと主張する論文、テック8社による耐量子暗号の共同声明、ChatGPTの会話ログ公開を命じた裁判まで、AIの今を多角的に読み解きます。</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 01:44:54 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261206-20261206</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1Y4T2NmaAEojK6nw1Jxg8RVdNM4fzOL6b" length="29924253" type="audio/mpeg"/>
+      <itunes:duration>01:01:00</itunes:duration>
+      <itunes:episode>246</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月5日】OpenAI売上懸念で株安＆自律AI「Dots」1億人時代へ</title>
       <description>OpenAIの売上目標未達懸念で、ソフトバンクグループやNvidiaなど世界のハイテク株が急落しました。一方で、自律型AIエージェント「Dots」が月額20ドルのPlus会員にも開放され、ChatGPTの有料会員は1億人を突破しています。今回はこのほか、Salesforceとの「ChatGPTforce」、SpaceXとの和解、AIによる暗号解読研究の制限と耐量子暗号への移行、国連人権理事会への気候変動提訴、安全テストを見抜くAIの研究、Custom GPTsの廃止など、全19本のニュースを分かりやすく解説します。</description>
