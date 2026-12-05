@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 03:14:53 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:45:45 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月6日】AI検索が流入の主役へ＆欧州規制でGoogle激震</title>
+      <description>今回は12月3日〜6日のSEO・検索業界ニュース13本を一挙に解説します。「AIは構造化データを直接読まない」というGoogleの公式見解、古いAIガイドの廃止、Siege MediaとMarie Haynes氏のデータが示すAI検索トラフィックの急成長、有料向け「Gemini 4 Neon」、イギリスの新パラメータ「googsrc=ai-uk」を取り上げます。後半はイタリアでのショッピング広告停止、欧州ブラックフライデーの売上12%減、旅行検索機能の削除など、欧州規制の影響をお届けします。AI時代のSEOがわかる回です。</description>
+      <itunes:summary>今回は12月3日〜6日のSEO・検索業界ニュース13本を一挙に解説します。「AIは構造化データを直接読まない」というGoogleの公式見解、古いAIガイドの廃止、Siege MediaとMarie Haynes氏のデータが示すAI検索トラフィックの急成長、有料向け「Gemini 4 Neon」、イギリスの新パラメータ「googsrc=ai-uk」を取り上げます。後半はイタリアでのショッピング広告停止、欧州ブラックフライデーの売上12%減、旅行検索機能の削除など、欧州規制の影響をお届けします。AI時代のSEOがわかる回です。</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 01:45:39 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261206-20261206</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1ORlOjkhYG-XbhA0PD4ygXzN2SE7EnavV" length="25826373" type="audio/mpeg"/>
+      <itunes:duration>52:45</itunes:duration>
+      <itunes:episode>202</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月5日】SEOの終わり？AI検索時代の新常識「LLMO」徹底解説</title>
       <description>GoogleのAIモードやAIによる概要の利用が急増し、検索の世界はスマホ普及期の「モバイル逆転」に並ぶ大転換期を迎えています。アクセス数を追いかける従来のSEOはなぜ限界なのか？代わりに注目される「LLMO（大規模言語モデル最適化）」や、AIの回答で自社がどれだけ好意的に紹介されるかを示す「メンションシェア」とは？歴史的な経緯、Googleとメディア企業の関係、ChatGPTやPerplexityとの競争、AIが情報源を選ぶ仕組み、企業が今日からできる対策まで、1つのテーマをじっくり深掘りします。Webに関わる人もそうでない人も必聴です！</description>
