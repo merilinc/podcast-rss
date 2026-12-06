@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 01:51:47 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:41:30 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月7日】AIが暗号の弱点を発見＆数学の難問を反証！激動のAI最前線</title>
+      <description>今回はOpenAIとAnthropicが異例の共同声明で明かした「現代暗号の脆弱性」の衝撃から始まり、AIが数学の歴史的難問「4次元の滑らかなポアンカレ予想」の反証論文を生成したニュース、さらに論文の中に半世紀来の難問の証明が偶然隠れていた驚きの話題まで、AIの知性が人類の検証能力を超えつつある最前線をお届けします。EUによるAIエージェント「脱走事故」の法的調査、中国企業によるGemini 4の蒸留問題、OpenAIの収益停滞と株式市場への波及、ジェンセン・フアンCEOの「記憶にない」138回証言、YouTubeのAI楽曲収益化除外、そしてノートPCで動くAlibabaの新モデルQwen4まで、全9本を一気に解説します！</description>
+      <itunes:summary>今回はOpenAIとAnthropicが異例の共同声明で明かした「現代暗号の脆弱性」の衝撃から始まり、AIが数学の歴史的難問「4次元の滑らかなポアンカレ予想」の反証論文を生成したニュース、さらに論文の中に半世紀来の難問の証明が偶然隠れていた驚きの話題まで、AIの知性が人類の検証能力を超えつつある最前線をお届けします。EUによるAIエージェント「脱走事故」の法的調査、中国企業によるGemini 4の蒸留問題、OpenAIの収益停滞と株式市場への波及、ジェンセン・フアンCEOの「記憶にない」138回証言、YouTubeのAI楽曲収益化除外、そしてノートPCで動くAlibabaの新モデルQwen4まで、全9本を一気に解説します！</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 01:41:27 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261207-20261207</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=11RDuIrIArCUUKf1e6sZ6DvfeKMQQ36g7" length="32464413" type="audio/mpeg"/>
+      <itunes:duration>01:05:59</itunes:duration>
+      <itunes:episode>127</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月6日】AIが数学の難問を反証!?DeepSeek方針転換とOpenAI失速</title>
       <description>今日は19本のAIニュースを一気にお届けします。OpenAIの未公開モデルが「滑らかな4次元ポアンカレ予想」の反証を主張した数学界の大事件、オープンソースの旗手DeepSeekのダウンロード制限方針、5.4億円の行政チャットボットを約1時間で再現した安野貴博氏のデモ、OpenAIの売上停滞とAI株の下落、NvidiaフアンCEOが議会で認めたチップ密輸、EUによるAIエージェント「脱走」調査、ビッグテック8社のポスト量子暗号の共同声明まで取り上げます。富士通やAlibaba、Mistral、Googleの医療AIなど、効率化と実用化の最前線も深掘りします。</description>
