@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 01:45:45 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:46:37 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月7日】ゼロクリック神話崩壊！AI検索時代のSEO新常識</title>
+      <description>「AI検索が普及するとサイトにアクセスが来なくなる」という定説を、250万クリックの実測データが覆しました！今回はAI検索のクリック率の実態、Search Consoleで始まったAIクリックデータの開示、Discoverでの粗悪AIコンテンツの排除、AI Modeの新機能「ブランド用サイトカード」、AI枠への広告配信、新モデル「Gemini 4 Neon」、欧州での旅行予約パネル、Google公式の「Search Ranking Hub」開設まで、全11本のSEOニュースを解説します。キーワードは「優れたSEOは、そのまま優れたGEO」。Webに関わる方は必聴です！</description>
+      <itunes:summary>「AI検索が普及するとサイトにアクセスが来なくなる」という定説を、250万クリックの実測データが覆しました！今回はAI検索のクリック率の実態、Search Consoleで始まったAIクリックデータの開示、Discoverでの粗悪AIコンテンツの排除、AI Modeの新機能「ブランド用サイトカード」、AI枠への広告配信、新モデル「Gemini 4 Neon」、欧州での旅行予約パネル、Google公式の「Search Ranking Hub」開設まで、全11本のSEOニュースを解説します。キーワードは「優れたSEOは、そのまま優れたGEO」。Webに関わる方は必聴です！</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 01:46:34 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261207-20261207</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1U5bRFJ6DiXkpiaimfXFDIQaL6mQ__LA9" length="24775629" type="audio/mpeg"/>
+      <itunes:duration>50:23</itunes:duration>
+      <itunes:episode>203</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月6日】AI検索が流入の主役へ＆欧州規制でGoogle激震</title>
       <description>今回は12月3日〜6日のSEO・検索業界ニュース13本を一挙に解説します。「AIは構造化データを直接読まない」というGoogleの公式見解、古いAIガイドの廃止、Siege MediaとMarie Haynes氏のデータが示すAI検索トラフィックの急成長、有料向け「Gemini 4 Neon」、イギリスの新パラメータ「googsrc=ai-uk」を取り上げます。後半はイタリアでのショッピング広告停止、欧州ブラックフライデーの売上12%減、旅行検索機能の削除など、欧州規制の影響をお届けします。AI時代のSEOがわかる回です。</description>
