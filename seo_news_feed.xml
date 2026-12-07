@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 01:46:37 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:46:22 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月8日】Google Discoverに新関門＆ChatGPT広告が本格化</title>
+      <description>今日はSEOと広告の最新ニュースを15本お届けします。Google Discoverに導入された「適格性ゲート」によるAIスロップ排除、Google幹部が語る「AIか人間かは問わない」発言、Facebook Answersの1200万URL急増、EUによるOpenAI・Anthropicへの調査、そして「AIに課金する米国人はわずか2.9%」というハーバード大の調査からChatGPTのカルーセル広告まで。AIと検索の融合で、ネットの“お金の流れ”がどう変わるのかをわかりやすく解説します！</description>
+      <itunes:summary>今日はSEOと広告の最新ニュースを15本お届けします。Google Discoverに導入された「適格性ゲート」によるAIスロップ排除、Google幹部が語る「AIか人間かは問わない」発言、Facebook Answersの1200万URL急増、EUによるOpenAI・Anthropicへの調査、そして「AIに課金する米国人はわずか2.9%」というハーバード大の調査からChatGPTのカルーセル広告まで。AIと検索の融合で、ネットの“お金の流れ”がどう変わるのかをわかりやすく解説します！</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 01:46:16 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261208-20261208</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1CI7YprChhP3bCrovdb9B9tYtDboEXk8I" length="25234365" type="audio/mpeg"/>
+      <itunes:duration>51:27</itunes:duration>
+      <itunes:episode>204</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月7日】ゼロクリック神話崩壊！AI検索時代のSEO新常識</title>
       <description>「AI検索が普及するとサイトにアクセスが来なくなる」という定説を、250万クリックの実測データが覆しました！今回はAI検索のクリック率の実態、Search Consoleで始まったAIクリックデータの開示、Discoverでの粗悪AIコンテンツの排除、AI Modeの新機能「ブランド用サイトカード」、AI枠への広告配信、新モデル「Gemini 4 Neon」、欧州での旅行予約パネル、Google公式の「Search Ranking Hub」開設まで、全11本のSEOニュースを解説します。キーワードは「優れたSEOは、そのまま優れたGEO」。Webに関わる方は必聴です！</description>
