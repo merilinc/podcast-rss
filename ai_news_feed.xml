@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 01:41:30 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:53:30 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月8日】AIが暗号の弱点を発見！数学難問の反証とAI「停止点」論争</title>
+      <description>12月5日〜7日のAIニュースを一挙22本お届けします。OpenAIとAnthropicが共同発表した「既存暗号の数学的弱点の発見」と耐量子暗号への前倒し移行、AIによる4次元ポアンカレ予想の反証主張、ARC-AGI-2での91%突破を取り上げます。さらに、業界トップや米英情報機関から相次ぐ「開発停止」「外部監査」の議論、Apple・Meta・Googleのエージェント戦略、Higgsfieldの急成長、Blue Originへの巨額出資、AI課金率2.9%の衝撃データまで解説します。技術のアクセルと規制のブレーキが激しくぶつかった3日間を、わかりやすく読み解きます。</description>
+      <itunes:summary>12月5日〜7日のAIニュースを一挙22本お届けします。OpenAIとAnthropicが共同発表した「既存暗号の数学的弱点の発見」と耐量子暗号への前倒し移行、AIによる4次元ポアンカレ予想の反証主張、ARC-AGI-2での91%突破を取り上げます。さらに、業界トップや米英情報機関から相次ぐ「開発停止」「外部監査」の議論、Apple・Meta・Googleのエージェント戦略、Higgsfieldの急成長、Blue Originへの巨額出資、AI課金率2.9%の衝撃データまで解説します。技術のアクセルと規制のブレーキが激しくぶつかった3日間を、わかりやすく読み解きます。</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 01:53:26 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261208-20261208</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1r5Zp4tvJHo04-4MCB0DUUU22Be0Y1we3" length="38638581" type="audio/mpeg"/>
+      <itunes:duration>01:18:37</itunes:duration>
+      <itunes:episode>128</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月7日】AIが暗号の弱点を発見＆数学の難問を反証！激動のAI最前線</title>
       <description>今回はOpenAIとAnthropicが異例の共同声明で明かした「現代暗号の脆弱性」の衝撃から始まり、AIが数学の歴史的難問「4次元の滑らかなポアンカレ予想」の反証論文を生成したニュース、さらに論文の中に半世紀来の難問の証明が偶然隠れていた驚きの話題まで、AIの知性が人類の検証能力を超えつつある最前線をお届けします。EUによるAIエージェント「脱走事故」の法的調査、中国企業によるGemini 4の蒸留問題、OpenAIの収益停滞と株式市場への波及、ジェンセン・フアンCEOの「記憶にない」138回証言、YouTubeのAI楽曲収益化除外、そしてノートPCで動くAlibabaの新モデルQwen4まで、全9本を一気に解説します！</description>
