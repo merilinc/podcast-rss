@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 01:46:22 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:55:39 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月9日】ChatGPT広告が本格始動！AI検索広告の覇権争い</title>
+      <description>今日はAI時代の検索広告に関するニュースを7本まとめてお届けします。OpenAIはChatGPT広告とGoogleアナリティクス4の連携ベータ版を公開し、さらに「今すぐ購入」ボタン付き広告のテストも始めました。迎え撃つGoogleは、求人情報からGeminiアプリへの広告導入準備が判明しています。このほか、広告主の39%が検索データを失っているというIAB調査、イタリアでのショッピング広告の緊急停止、WPPが予測する「生成AI検索広告229億ドル市場」、クリスマス後の「Q5」広告戦略も取り上げます。マーケターでなくても楽しめるよう、やさしく解説します！</description>
+      <itunes:summary>今日はAI時代の検索広告に関するニュースを7本まとめてお届けします。OpenAIはChatGPT広告とGoogleアナリティクス4の連携ベータ版を公開し、さらに「今すぐ購入」ボタン付き広告のテストも始めました。迎え撃つGoogleは、求人情報からGeminiアプリへの広告導入準備が判明しています。このほか、広告主の39%が検索データを失っているというIAB調査、イタリアでのショッピング広告の緊急停止、WPPが予測する「生成AI検索広告229億ドル市場」、クリスマス後の「Q5」広告戦略も取り上げます。マーケターでなくても楽しめるよう、やさしく解説します！</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 01:55:35 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261209-20261209</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1zOYMoYSd5PvD-j8WZmCpcO7iBVuKXoy-" length="22053669" type="audio/mpeg"/>
+      <itunes:duration>45:06</itunes:duration>
+      <itunes:episode>205</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月8日】Google Discoverに新関門＆ChatGPT広告が本格化</title>
       <description>今日はSEOと広告の最新ニュースを15本お届けします。Google Discoverに導入された「適格性ゲート」によるAIスロップ排除、Google幹部が語る「AIか人間かは問わない」発言、Facebook Answersの1200万URL急増、EUによるOpenAI・Anthropicへの調査、そして「AIに課金する米国人はわずか2.9%」というハーバード大の調査からChatGPTのカルーセル広告まで。AIと検索の融合で、ネットの“お金の流れ”がどう変わるのかをわかりやすく解説します！</description>
