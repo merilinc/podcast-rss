@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 01:53:30 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:57:33 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月9日】AIが暗号の弱点を発見！規制強化とエージェント覇権争い</title>
+      <description>2026年12月第2週は、AIの進化が「歴史的な成果」と「安全保障上の危機」を同時に生んだ週でした。AIがインターネット暗号の数学的な弱点を見つけ、NSAが研究の一時停止を要請。さらに、OpenAIのAIが100年以上未解決だった4次元ポアンカレ予想の反証を主張しています。Microsoftは包括的なAI安全法を議会に求め、米議会ではSAFE AI Actの議論が本格化しました。ほかにも、AIエージェントをめぐるオープン陣営とAppleの争い、NYTによるSpaceXSI提訴、MetaのMuse、YouTubeのAI楽曲ポリシーなど、全22本をじっくり解説します！</description>
+      <itunes:summary>2026年12月第2週は、AIの進化が「歴史的な成果」と「安全保障上の危機」を同時に生んだ週でした。AIがインターネット暗号の数学的な弱点を見つけ、NSAが研究の一時停止を要請。さらに、OpenAIのAIが100年以上未解決だった4次元ポアンカレ予想の反証を主張しています。Microsoftは包括的なAI安全法を議会に求め、米議会ではSAFE AI Actの議論が本格化しました。ほかにも、AIエージェントをめぐるオープン陣営とAppleの争い、NYTによるSpaceXSI提訴、MetaのMuse、YouTubeのAI楽曲ポリシーなど、全22本をじっくり解説します！</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 01:57:30 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261209-20261209</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1Mo9ONDfoJ1OAXFNYWvoLJe3SN1Me19wn" length="35204565" type="audio/mpeg"/>
+      <itunes:duration>01:11:46</itunes:duration>
+      <itunes:episode>129</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月8日】AIが暗号の弱点を発見！数学難問の反証とAI「停止点」論争</title>
       <description>12月5日〜7日のAIニュースを一挙22本お届けします。OpenAIとAnthropicが共同発表した「既存暗号の数学的弱点の発見」と耐量子暗号への前倒し移行、AIによる4次元ポアンカレ予想の反証主張、ARC-AGI-2での91%突破を取り上げます。さらに、業界トップや米英情報機関から相次ぐ「開発停止」「外部監査」の議論、Apple・Meta・Googleのエージェント戦略、Higgsfieldの急成長、Blue Originへの巨額出資、AI課金率2.9%の衝撃データまで解説します。技術のアクセルと規制のブレーキが激しくぶつかった3日間を、わかりやすく読み解きます。</description>
