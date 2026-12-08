@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 01:43:40 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:48 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月9日】AIが暗号の弱点を発見！？OpenAI激動の一週間</title>
+      <description>今日はChatGPTとOpenAIに関するニュースを13本お届けします。OpenAIとAnthropicが「未公開AIが既存の暗号に弱点を見つけた」と発表した共同声明、OpenAI・NVIDIA・Microsoftらによるエージェント共通規格「Interoperable Context」、AIによる4次元ポアンカレ予想の反証論文とその真偽をめぐる議論を取り上げます。さらに、銃乱射事件訴訟とAI企業の「警告の義務」、メディア側が勝った著作権訴訟、ChatGPT広告の30億ドルという数字の読み方、Greg Brockman氏の「事実上のナンバー2」体制まで解説します。</description>
+      <itunes:summary>今日はChatGPTとOpenAIに関するニュースを13本お届けします。OpenAIとAnthropicが「未公開AIが既存の暗号に弱点を見つけた」と発表した共同声明、OpenAI・NVIDIA・Microsoftらによるエージェント共通規格「Interoperable Context」、AIによる4次元ポアンカレ予想の反証論文とその真偽をめぐる議論を取り上げます。さらに、銃乱射事件訴訟とAI企業の「警告の義務」、メディア側が勝った著作権訴訟、ChatGPT広告の30億ドルという数字の読み方、Greg Brockman氏の「事実上のナンバー2」体制まで解説します。</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 01:59:43 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261209-20261209</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1MN9SbvNAEH5uWp7qxrJFpWeFkujt6NtP" length="30698853" type="audio/mpeg"/>
+      <itunes:duration>01:02:54</itunes:duration>
+      <itunes:episode>248</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月7日】AIが暗号の弱点を発見！OpenAIとAnthropic異例の共同声明</title>
       <description>今日は、OpenAIとAnthropicの未公開AIが、ネットを守る暗号の数学的な弱点を発見したという衝撃のニュースからお届けします。さらに、ChatGPTの常時稼働エージェント「Dots」が指示なしで数学の記録を更新した話や、旧モデルAPI終了に伴う実質4倍の値上げ、IPOを見据えた収益重視への転換、研究者が警告する「p(zoo)」リスク、国連への環境提訴、銃撃事件のチャットログ開示命令、カリフォルニア州との包括契約、広告事業の急成長まで、全16本のニュースを分かりやすく解説します！</description>
