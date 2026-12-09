@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 01:57:33 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:53:15 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月10日】AIが制御不能に？中国AIの脅威とMicrosoftの警告</title>
+      <description>今日は2026年12月7日〜9日のAIニュースを15本まとめてお届けします。中国のオープンモデルが米国最高峰AIと同等のサイバー攻撃能力に達したという英国の警告、Microsoftのブラッド・スミス社長による「AIが制御不能になりつつある」という異例の発言、AnthropicによるClaudeの暗号解読研究の全面禁止など、AIと安全保障が大きな転換点を迎えています。ほかにも、Samsungの約2.1兆円の巨額買収、OpenAIとマツダの車体設計AI、Claudeによる新しい準惑星候補の発見、NYTによるGrok提訴、Spotifyの人員削減まで、AIが社会に与える光と影を分かりやすく解説します！</description>
+      <itunes:summary>今日は2026年12月7日〜9日のAIニュースを15本まとめてお届けします。中国のオープンモデルが米国最高峰AIと同等のサイバー攻撃能力に達したという英国の警告、Microsoftのブラッド・スミス社長による「AIが制御不能になりつつある」という異例の発言、AnthropicによるClaudeの暗号解読研究の全面禁止など、AIと安全保障が大きな転換点を迎えています。ほかにも、Samsungの約2.1兆円の巨額買収、OpenAIとマツダの車体設計AI、Claudeによる新しい準惑星候補の発見、NYTによるGrok提訴、Spotifyの人員削減まで、AIが社会に与える光と影を分かりやすく解説します！</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 01:53:10 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261210-20261210</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1lNMSFIO900N5n-WD9UhVjyohdFIsc6zm" length="41321349" type="audio/mpeg"/>
+      <itunes:duration>01:24:00</itunes:duration>
+      <itunes:episode>130</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月9日】AIが暗号の弱点を発見！規制強化とエージェント覇権争い</title>
       <description>2026年12月第2週は、AIの進化が「歴史的な成果」と「安全保障上の危機」を同時に生んだ週でした。AIがインターネット暗号の数学的な弱点を見つけ、NSAが研究の一時停止を要請。さらに、OpenAIのAIが100年以上未解決だった4次元ポアンカレ予想の反証を主張しています。Microsoftは包括的なAI安全法を議会に求め、米議会ではSAFE AI Actの議論が本格化しました。ほかにも、AIエージェントをめぐるオープン陣営とAppleの争い、NYTによるSpaceXSI提訴、MetaのMuse、YouTubeのAI楽曲ポリシーなど、全22本をじっくり解説します！</description>
