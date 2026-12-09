@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 01:59:48 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:55:18 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月10日】AIが暗号の弱点を発見！OpenAIの安全と広告最前線</title>
+      <description>今日はOpenAIとAnthropicのAIが、インターネットを守る「楕円曲線暗号」の数学的な弱点を発見したという衝撃ニュースから。ハードウェアの隠れた脆弱性を探すバイナリスキャンサービス、重大脆弱性「NemesIIS」へのAI協調対応など、サイバーセキュリティの大変化を解説します。さらに、学校銃乱射事件を巡るChatGPTの会話記録公開問題、Plusの利用上限への不満、年換算30億ドルに達した広告事業、AIの記憶を持ち運ぶ新規格、ソウルのポップアップストア、そしてChatGPTが脳の病気の兆候に気づいた話まで、全18トピックをお届けします！</description>
+      <itunes:summary>今日はOpenAIとAnthropicのAIが、インターネットを守る「楕円曲線暗号」の数学的な弱点を発見したという衝撃ニュースから。ハードウェアの隠れた脆弱性を探すバイナリスキャンサービス、重大脆弱性「NemesIIS」へのAI協調対応など、サイバーセキュリティの大変化を解説します。さらに、学校銃乱射事件を巡るChatGPTの会話記録公開問題、Plusの利用上限への不満、年換算30億ドルに達した広告事業、AIの記憶を持ち運ぶ新規格、ソウルのポップアップストア、そしてChatGPTが脳の病気の兆候に気づいた話まで、全18トピックをお届けします！</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 01:55:14 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261210-20261210</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1izjkfOiPIVjvBV3my_f0InllemLfcf63" length="35071365" type="audio/mpeg"/>
+      <itunes:duration>01:11:13</itunes:duration>
+      <itunes:episode>249</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月9日】AIが暗号の弱点を発見！？OpenAI激動の一週間</title>
       <description>今日はChatGPTとOpenAIに関するニュースを13本お届けします。OpenAIとAnthropicが「未公開AIが既存の暗号に弱点を見つけた」と発表した共同声明、OpenAI・NVIDIA・Microsoftらによるエージェント共通規格「Interoperable Context」、AIによる4次元ポアンカレ予想の反証論文とその真偽をめぐる議論を取り上げます。さらに、銃乱射事件訴訟とAI企業の「警告の義務」、メディア側が勝った著作権訴訟、ChatGPT広告の30億ドルという数字の読み方、Greg Brockman氏の「事実上のナンバー2」体制まで解説します。</description>
