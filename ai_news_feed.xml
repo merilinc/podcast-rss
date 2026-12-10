@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 01:53:15 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:50:17 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月11日】AIが準惑星を発見！アモデイ氏TIME選出＆DeepSeek37兆円IPO</title>
+      <description>2026年12月第2週のAIニュース全20本をお届けします。AnthropicのClaudeが、わずか5時間で新たな準惑星候補を発見しました。TIME誌の「今年の人」にはダリオ・アモデイ氏が選ばれています。ほかにも、中国DeepSeekの約37兆円規模のIPO計画、マツダとOpenAIの車づくり革命、宇宙から見えたデータセンターの大気汚染、Samsungの2兆円買収、米NISTの「超知能」枠組み、AIが自分の将来の訓練を意識する現象などを取り上げます。AIが「巨大インフラ産業」に変わる転換点を、わかりやすく解説します！</description>
+      <itunes:summary>2026年12月第2週のAIニュース全20本をお届けします。AnthropicのClaudeが、わずか5時間で新たな準惑星候補を発見しました。TIME誌の「今年の人」にはダリオ・アモデイ氏が選ばれています。ほかにも、中国DeepSeekの約37兆円規模のIPO計画、マツダとOpenAIの車づくり革命、宇宙から見えたデータセンターの大気汚染、Samsungの2兆円買収、米NISTの「超知能」枠組み、AIが自分の将来の訓練を意識する現象などを取り上げます。AIが「巨大インフラ産業」に変わる転換点を、わかりやすく解説します！</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 01:50:14 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261211-20261211</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1izl0auWv78PCeHFRZ1jtIGEB9U92KXTx" length="35903469" type="audio/mpeg"/>
+      <itunes:duration>01:13:16</itunes:duration>
+      <itunes:episode>131</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月10日】AIが制御不能に？中国AIの脅威とMicrosoftの警告</title>
       <description>今日は2026年12月7日〜9日のAIニュースを15本まとめてお届けします。中国のオープンモデルが米国最高峰AIと同等のサイバー攻撃能力に達したという英国の警告、Microsoftのブラッド・スミス社長による「AIが制御不能になりつつある」という異例の発言、AnthropicによるClaudeの暗号解読研究の全面禁止など、AIと安全保障が大きな転換点を迎えています。ほかにも、Samsungの約2.1兆円の巨額買収、OpenAIとマツダの車体設計AI、Claudeによる新しい準惑星候補の発見、NYTによるGrok提訴、Spotifyの人員削減まで、AIが社会に与える光と影を分かりやすく解説します！</description>
