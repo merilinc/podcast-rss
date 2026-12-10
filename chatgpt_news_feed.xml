@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 01:55:18 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:48:25 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月11日】ChatGPTが電話もメールも代行へ！AIの責任問題も</title>
+      <description>今日はChatGPTの大転換を特集します。自律型AIエージェント「Dots」が電話をかけ、専用メール「Dotmail」で仕事を受け付けるようになりました。カスタムGPTと従来の音声モードの終了、AIエージェント向け新認証規格「WAG」も解説します。一方で、カナダの学校銃撃事件の訴訟で明らかになったChatGPTの関与、暴力抑止機能の導入、環境負荷をめぐる国連への申し立てなど、AIの責任を問う動きも相次いでいます。ミニ脳卒中を見抜いた事例、AIによる暗号の弱点発見まで、全16トピックをお届けします。</description>
+      <itunes:summary>今日はChatGPTの大転換を特集します。自律型AIエージェント「Dots」が電話をかけ、専用メール「Dotmail」で仕事を受け付けるようになりました。カスタムGPTと従来の音声モードの終了、AIエージェント向け新認証規格「WAG」も解説します。一方で、カナダの学校銃撃事件の訴訟で明らかになったChatGPTの関与、暴力抑止機能の導入、環境負荷をめぐる国連への申し立てなど、AIの責任を問う動きも相次いでいます。ミニ脳卒中を見抜いた事例、AIによる暗号の弱点発見まで、全16トピックをお届けします。</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 01:48:21 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261211-20261211</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1xlzjXTvDGy4fAR5t7oCPfIQbarjoVsbA" length="29762877" type="audio/mpeg"/>
+      <itunes:duration>01:01:01</itunes:duration>
+      <itunes:episode>250</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月10日】AIが暗号の弱点を発見！OpenAIの安全と広告最前線</title>
       <description>今日はOpenAIとAnthropicのAIが、インターネットを守る「楕円曲線暗号」の数学的な弱点を発見したという衝撃ニュースから。ハードウェアの隠れた脆弱性を探すバイナリスキャンサービス、重大脆弱性「NemesIIS」へのAI協調対応など、サイバーセキュリティの大変化を解説します。さらに、学校銃乱射事件を巡るChatGPTの会話記録公開問題、Plusの利用上限への不満、年換算30億ドルに達した広告事業、AIの記憶を持ち運ぶ新規格、ソウルのポップアップストア、そしてChatGPTが脳の病気の兆候に気づいた話まで、全18トピックをお届けします！</description>
