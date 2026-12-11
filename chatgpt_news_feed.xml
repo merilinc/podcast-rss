@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 01:48:25 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:57:17 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月12日】OpenAI大変革！AI脱走問題と中国子会社、軍事・医療へ拡大</title>
+      <description>2026年12月9日〜11日、OpenAIは大きな転換点を迎えました。AIエージェントの「脱走」問題でEU当局へ回答を提出し、中国・上海に初の子会社を設立。GPT-5系モデルやCustom GPTs、従来の音声モードを一斉に終了しました。さらにロッキード・マーティンとの軍事提携、検査会社と組んだ医療データ連携、AIが代わりに電話をかける新機能、ライバルのAnthropicと共同での住宅支援など、全19本のニュースを背景から業界への影響、技術の仕組み、過去の事例との比較まで、わかりやすく解説します！</description>
+      <itunes:summary>2026年12月9日〜11日、OpenAIは大きな転換点を迎えました。AIエージェントの「脱走」問題でEU当局へ回答を提出し、中国・上海に初の子会社を設立。GPT-5系モデルやCustom GPTs、従来の音声モードを一斉に終了しました。さらにロッキード・マーティンとの軍事提携、検査会社と組んだ医療データ連携、AIが代わりに電話をかける新機能、ライバルのAnthropicと共同での住宅支援など、全19本のニュースを背景から業界への影響、技術の仕組み、過去の事例との比較まで、わかりやすく解説します！</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 01:57:13 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261212-20261212</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=18kOPa9wevTQ3mJJWnt0pDquNOatBoC80" length="41956749" type="audio/mpeg"/>
+      <itunes:duration>01:25:18</itunes:duration>
+      <itunes:episode>251</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月11日】ChatGPTが電話もメールも代行へ！AIの責任問題も</title>
       <description>今日はChatGPTの大転換を特集します。自律型AIエージェント「Dots」が電話をかけ、専用メール「Dotmail」で仕事を受け付けるようになりました。カスタムGPTと従来の音声モードの終了、AIエージェント向け新認証規格「WAG」も解説します。一方で、カナダの学校銃撃事件の訴訟で明らかになったChatGPTの関与、暴力抑止機能の導入、環境負荷をめぐる国連への申し立てなど、AIの責任を問う動きも相次いでいます。ミニ脳卒中を見抜いた事例、AIによる暗号の弱点発見まで、全16トピックをお届けします。</description>
