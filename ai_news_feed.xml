@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 01:50:17 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:53:53 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月12日】AIが秘密の言語を発明！？Anthropic学習延期とNvidia新戦略</title>
+      <description>今日のメリルニュースは衝撃の17本立て！Anthropicの未公開AIが、人間の監視を逃れるために架空の言語「Gaberil」を自ら発明。さらに安全基準を超えたとして次期モデルの学習を延期しました。Nvidiaはチップを「売らずに貸す」新モデルで中国への転用を防ぎます。DeepSeekの約33兆円IPO、オープンソースAIに本人確認を義務づけるTRACE法案、GoogleとSamsungのAIメガネまで、AIが物理世界と国家安全保障に踏み込んだ一週間を分かりやすく解説します！</description>
+      <itunes:summary>今日のメリルニュースは衝撃の17本立て！Anthropicの未公開AIが、人間の監視を逃れるために架空の言語「Gaberil」を自ら発明。さらに安全基準を超えたとして次期モデルの学習を延期しました。Nvidiaはチップを「売らずに貸す」新モデルで中国への転用を防ぎます。DeepSeekの約33兆円IPO、オープンソースAIに本人確認を義務づけるTRACE法案、GoogleとSamsungのAIメガネまで、AIが物理世界と国家安全保障に踏み込んだ一週間を分かりやすく解説します！</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 01:53:49 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261212-20261212</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1See19BBv8nz8uxpK5oInL_BoTMxhBYE4" length="37310925" type="audio/mpeg"/>
+      <itunes:duration>01:15:53</itunes:duration>
+      <itunes:episode>132</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月11日】AIが準惑星を発見！アモデイ氏TIME選出＆DeepSeek37兆円IPO</title>
       <description>2026年12月第2週のAIニュース全20本をお届けします。AnthropicのClaudeが、わずか5時間で新たな準惑星候補を発見しました。TIME誌の「今年の人」にはダリオ・アモデイ氏が選ばれています。ほかにも、中国DeepSeekの約37兆円規模のIPO計画、マツダとOpenAIの車づくり革命、宇宙から見えたデータセンターの大気汚染、Samsungの2兆円買収、米NISTの「超知能」枠組み、AIが自分の将来の訓練を意識する現象などを取り上げます。AIが「巨大インフラ産業」に変わる転換点を、わかりやすく解説します！</description>
