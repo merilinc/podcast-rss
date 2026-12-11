@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 01:51:17 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:51:18 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月12日】GA4にAI検索レポート統合＆ChatGPT広告が対話型へ進化</title>
+      <description>AI検索の「見える化」と「お金の流れ」が一気に動いた1週間！GA4への生成AIレポート統合、15ヶ月ぶりの品質評価者ガイドライン改訂、AIスパムを83%削減する「SearchInject」、わずか28時間で終わったスパムアップデートなど、Googleの大型ニュースを総ざらい。さらにChewyのAI流入790%増、ChatGPT Adsのビジネスエージェント、YouTubeのワンタップ購入、AI動画広告の「人の顔」解禁まで、全23トピックをAIくんとサチコが分かりやすく解説します。</description>
+      <itunes:summary>AI検索の「見える化」と「お金の流れ」が一気に動いた1週間！GA4への生成AIレポート統合、15ヶ月ぶりの品質評価者ガイドライン改訂、AIスパムを83%削減する「SearchInject」、わずか28時間で終わったスパムアップデートなど、Googleの大型ニュースを総ざらい。さらにChewyのAI流入790%増、ChatGPT Adsのビジネスエージェント、YouTubeのワンタップ購入、AI動画広告の「人の顔」解禁まで、全23トピックをAIくんとサチコが分かりやすく解説します。</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 01:51:14 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261212-20261212</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1JAgoYyurMJ-Q5Wf9AcSDpzPP8bPilnMw" length="30032997" type="audio/mpeg"/>
+      <itunes:duration>01:01:07</itunes:duration>
+      <itunes:episode>207</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月10日】Google防御網SearchInject＆ChatGPT広告の新時代</title>
       <description>AI検索が当たり前になった今、検索と広告のルールが大きく変わり始めています。今回は、AI検索の回答を悪意ある指示から守るGoogleの新しい防御技術「SearchInject」、15語を超える長文検索が3倍に増えた検索行動の変化、ChatGPTの大型広告枠「Hero Ad Units」と会話の文脈で広告を出す新しい配信モデルを取り上げます。さらに、Googleの「Discovery Ads」、AI生成ラベル、画像モデル「Nano Banana 3」、メールアドレスを持つAI同僚「minis」、そして「Year in Search 2026」まで、全10本をじっくり解説します。</description>
