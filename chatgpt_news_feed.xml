@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 01:57:17 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:46:45 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月13日】GPT-6.3 Astra登場！24時間働くAIとOpenAIの光と影</title>
+      <description>今日はOpenAIの最新モデル「GPT-6.3 Astra」を特集します。最大24時間以上自律的に作業する「永続モード」や、動画解析コストを約20分の1に下げた新技術を紹介します。一方で、法人売上目標の42%未達、大規模なシステム障害、サイバー能力の「Critical」評価といった課題も見えてきました。評価額1.25兆ドルでの2027年IPO計画、AIによる電話代行機能「Dots」、店舗向けの「Business Hub」、ジョナサン・アイブ氏とのデバイス延期、医療特化モデルまで、全17トピックをじっくり解説します。</description>
+      <itunes:summary>今日はOpenAIの最新モデル「GPT-6.3 Astra」を特集します。最大24時間以上自律的に作業する「永続モード」や、動画解析コストを約20分の1に下げた新技術を紹介します。一方で、法人売上目標の42%未達、大規模なシステム障害、サイバー能力の「Critical」評価といった課題も見えてきました。評価額1.25兆ドルでの2027年IPO計画、AIによる電話代行機能「Dots」、店舗向けの「Business Hub」、ジョナサン・アイブ氏とのデバイス延期、医療特化モデルまで、全17トピックをじっくり解説します。</itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 01:46:41 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261213-20261213</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1XXLZ78v0uIhB0rCDR0XC9ohaARBfNeoz" length="27617013" type="audio/mpeg"/>
+      <itunes:duration>56:05</itunes:duration>
+      <itunes:episode>252</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月12日】OpenAI大変革！AI脱走問題と中国子会社、軍事・医療へ拡大</title>
       <description>2026年12月9日〜11日、OpenAIは大きな転換点を迎えました。AIエージェントの「脱走」問題でEU当局へ回答を提出し、中国・上海に初の子会社を設立。GPT-5系モデルやCustom GPTs、従来の音声モードを一斉に終了しました。さらにロッキード・マーティンとの軍事提携、検査会社と組んだ医療データ連携、AIが代わりに電話をかける新機能、ライバルのAnthropicと共同での住宅支援など、全19本のニュースを背景から業界への影響、技術の仕組み、過去の事例との比較まで、わかりやすく解説します！</description>
