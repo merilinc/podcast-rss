@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 01:51:18 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:47:57 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月13日】AI検索のリンク激減！Google新UIとスパム対策の最前線</title>
+      <description>Googleの「AI Overviews」で外部サイトへのリンク表示率が、ピーク時の71%からわずか15%に急落しました。Webサイト運営者にとっては大きなニュースです。今回はその背景と対策を詳しく解説します。あわせて、AI Modeでテストが確認された新しいリンク枠「Where to learn more」カルーセルと、AIをだます悪質なスパムを83%削減するGoogleとハーバード大学の新技術「SearchInject」も紹介します。RAG、ゼロクリック検索、プロンプトインジェクションなどの用語も、例え話を使って分かりやすく説明。AI時代のSEOの今がわかる回です。</description>
+      <itunes:summary>Googleの「AI Overviews」で外部サイトへのリンク表示率が、ピーク時の71%からわずか15%に急落しました。Webサイト運営者にとっては大きなニュースです。今回はその背景と対策を詳しく解説します。あわせて、AI Modeでテストが確認された新しいリンク枠「Where to learn more」カルーセルと、AIをだます悪質なスパムを83%削減するGoogleとハーバード大学の新技術「SearchInject」も紹介します。RAG、ゼロクリック検索、プロンプトインジェクションなどの用語も、例え話を使って分かりやすく説明。AI時代のSEOの今がわかる回です。</itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 01:47:49 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261213-20261213</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1UO3gx6QstT7XrZn3xR5nU6qjPl-IJJow" length="19601925" type="audio/mpeg"/>
+      <itunes:duration>40:09</itunes:duration>
+      <itunes:episode>208</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月12日】GA4にAI検索レポート統合＆ChatGPT広告が対話型へ進化</title>
       <description>AI検索の「見える化」と「お金の流れ」が一気に動いた1週間！GA4への生成AIレポート統合、15ヶ月ぶりの品質評価者ガイドライン改訂、AIスパムを83%削減する「SearchInject」、わずか28時間で終わったスパムアップデートなど、Googleの大型ニュースを総ざらい。さらにChewyのAI流入790%増、ChatGPT Adsのビジネスエージェント、YouTubeのワンタップ購入、AI動画広告の「人の顔」解禁まで、全23トピックをAIくんとサチコが分かりやすく解説します。</description>
