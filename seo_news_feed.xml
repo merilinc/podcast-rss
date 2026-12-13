@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 01:47:57 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:45:18 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月14日】Google検索大変動の予兆とAIコマース時代の幕開け</title>
+      <description>今回は2026年12月11日〜12日のSEO・デジタルマーケティングニュース10本をまとめてお届けします。コアアップデート直前とみられる記録的な検索順位の変動、AI Overviewsの外部リンク表示率が約15%へ急落したという観測データ、約15ヶ月ぶりに改訂された検索品質評価ガイドラインを取り上げます。さらに、YouTube広告内で決済まで完結する新機能、ChatGPT Business HubとChatGPT Adsの大型アップデート、Google DiscoverのAI Slop対策も解説します。検索の常識が変わりつつある今、企業やメディアは何をすべきなのか。専門用語もかみ砕いて紹介します。</description>
+      <itunes:summary>今回は2026年12月11日〜12日のSEO・デジタルマーケティングニュース10本をまとめてお届けします。コアアップデート直前とみられる記録的な検索順位の変動、AI Overviewsの外部リンク表示率が約15%へ急落したという観測データ、約15ヶ月ぶりに改訂された検索品質評価ガイドラインを取り上げます。さらに、YouTube広告内で決済まで完結する新機能、ChatGPT Business HubとChatGPT Adsの大型アップデート、Google DiscoverのAI Slop対策も解説します。検索の常識が変わりつつある今、企業やメディアは何をすべきなのか。専門用語もかみ砕いて紹介します。</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 01:45:14 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261214-20261214</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1uA4BluU9Niv0JGFBGQyli7rBZP7hDWYR" length="27776397" type="audio/mpeg"/>
+      <itunes:duration>56:22</itunes:duration>
+      <itunes:episode>209</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月13日】AI検索のリンク激減！Google新UIとスパム対策の最前線</title>
       <description>Googleの「AI Overviews」で外部サイトへのリンク表示率が、ピーク時の71%からわずか15%に急落しました。Webサイト運営者にとっては大きなニュースです。今回はその背景と対策を詳しく解説します。あわせて、AI Modeでテストが確認された新しいリンク枠「Where to learn more」カルーセルと、AIをだます悪質なスパムを83%削減するGoogleとハーバード大学の新技術「SearchInject」も紹介します。RAG、ゼロクリック検索、プロンプトインジェクションなどの用語も、例え話を使って分かりやすく説明。AI時代のSEOの今がわかる回です。</description>
