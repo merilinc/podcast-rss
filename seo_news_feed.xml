@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 01:45:18 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:49:55 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月15日】見えないAI流入「ダークAIトラフィック」とGoogleのジレンマ</title>
+      <description>ChatGPTやClaudeから自社サイトに来た人が、アクセス解析では「どこから来たか分からない」状態になっています。今日は、この「ダークAIトラフィック」の正体と、データに頼りすぎることで有望な施策を打ち切ってしまうリスクを解説します。さらに、Alphabetの決算で表面化した「AI Modeが検索広告を圧迫する」というジレンマと、サイトへの流入より「AIに推薦されること」を重視する新しいSEOの考え方も紹介。マーケター必聴の回です！</description>
+      <itunes:summary>ChatGPTやClaudeから自社サイトに来た人が、アクセス解析では「どこから来たか分からない」状態になっています。今日は、この「ダークAIトラフィック」の正体と、データに頼りすぎることで有望な施策を打ち切ってしまうリスクを解説します。さらに、Alphabetの決算で表面化した「AI Modeが検索広告を圧迫する」というジレンマと、サイトへの流入より「AIに推薦されること」を重視する新しいSEOの考え方も紹介。マーケター必聴の回です！</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 01:49:51 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261215-20261215</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1r6kXz5PqVKZAZsH5RQeWp0SWoSt78E8g" length="25830333" type="audio/mpeg"/>
+      <itunes:duration>52:45</itunes:duration>
+      <itunes:episode>210</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月14日】Google検索大変動の予兆とAIコマース時代の幕開け</title>
       <description>今回は2026年12月11日〜12日のSEO・デジタルマーケティングニュース10本をまとめてお届けします。コアアップデート直前とみられる記録的な検索順位の変動、AI Overviewsの外部リンク表示率が約15%へ急落したという観測データ、約15ヶ月ぶりに改訂された検索品質評価ガイドラインを取り上げます。さらに、YouTube広告内で決済まで完結する新機能、ChatGPT Business HubとChatGPT Adsの大型アップデート、Google DiscoverのAI Slop対策も解説します。検索の常識が変わりつつある今、企業やメディアは何をすべきなのか。専門用語もかみ砕いて紹介します。</description>
