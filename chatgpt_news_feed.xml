@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 01:46:42 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:59:09 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月15日】GPT-6.3 Astra登場！OpenAI逆襲と試練の一週間</title>
+      <description>OpenAIの新フラッグシップ「GPT-6.3 Astra」が登場しました。最大24時間の自律作業モードや動画・音声の直接理解に加え、コーディングコストを73%削減したベンチマーク結果も話題です。一方で、法人向け売上の42%未達報道、ハッキングリスクの顕在化、Jony Ive氏と開発中のAIデバイスの延期、テキサスの巨大データセンター計画、リーマン予想の「AI証明」、カリフォルニア州の「キルスイッチ」行政命令など、気になるニュースが続いています。全20トピックをたっぷり解説します！</description>
+      <itunes:summary>OpenAIの新フラッグシップ「GPT-6.3 Astra」が登場しました。最大24時間の自律作業モードや動画・音声の直接理解に加え、コーディングコストを73%削減したベンチマーク結果も話題です。一方で、法人向け売上の42%未達報道、ハッキングリスクの顕在化、Jony Ive氏と開発中のAIデバイスの延期、テキサスの巨大データセンター計画、リーマン予想の「AI証明」、カリフォルニア州の「キルスイッチ」行政命令など、気になるニュースが続いています。全20トピックをたっぷり解説します！</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 01:59:05 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261215-20261215</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1EKUU2ggvsKsZ4ZlsQ0ngtSbFd4EbzFhd" length="33575349" type="audio/mpeg"/>
+      <itunes:duration>01:08:15</itunes:duration>
+      <itunes:episode>254</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月14日】GPT-6.3 Astra登場！AIがリーマン予想に挑む衝撃の1週間</title>
       <description>2026年12月11日〜14日のOpenAI・ChatGPT関連ニュース15本をまとめてお届けします。前モデルの不評を受けて前倒しで投入された新モデル「GPT-6.3 Astra」と、有料プランの利用枠3倍拡大を詳しく解説します。AIが拡張リーマン予想の証明案を公開した件や、AIが代わりに電話をかける「Dots」も取り上げます。さらに、Jony Ive氏と開発中のデバイスの延期、カスタムGPTの終了、Anthropicの猛追による収益の伸び悩み、オープンモデル規制の疑惑まで紹介します。AI業界の光と影がまとめてわかる回です。</description>
