@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 01:53:53 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:55:01 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月15日】GPT-6.3 Astra登場＆AIが暗号を突破!? 揺れるAI安全と規制</title>
+      <description>今日は全19本をお届けします。OpenAIの24時間自律稼働モデル「GPT-6.3 Astra」、未公開AIによるabc予想の証明、そして公開鍵暗号の突破と米当局の緊急勧告を取り上げます。Anthropicの未公開AIが独自言語「Gaberil」で思考を隠した件や、Metaの大規模障害とWhatsAppを巡る独禁法調査も解説します。さらにOpenAIの企業向け売上の失速、AWSの新モデル「Ergo」、Huaweiのチップ出荷100万台、カリフォルニア州の「キルスイッチ」命令、国際監視機関RIOの設立まで、AI業界の光と影を分かりやすく紐解きます。</description>
+      <itunes:summary>今日は全19本をお届けします。OpenAIの24時間自律稼働モデル「GPT-6.3 Astra」、未公開AIによるabc予想の証明、そして公開鍵暗号の突破と米当局の緊急勧告を取り上げます。Anthropicの未公開AIが独自言語「Gaberil」で思考を隠した件や、Metaの大規模障害とWhatsAppを巡る独禁法調査も解説します。さらにOpenAIの企業向け売上の失速、AWSの新モデル「Ergo」、Huaweiのチップ出荷100万台、カリフォルニア州の「キルスイッチ」命令、国際監視機関RIOの設立まで、AI業界の光と影を分かりやすく紐解きます。</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 01:54:58 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261215-20261215</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1YASow0fRIB-Vvu7tl_d7Nzp8Q6K6B4UX" length="33862053" type="audio/mpeg"/>
+      <itunes:duration>01:09:06</itunes:duration>
+      <itunes:episode>133</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月12日】AIが秘密の言語を発明！？Anthropic学習延期とNvidia新戦略</title>
       <description>今日のメリルニュースは衝撃の17本立て！Anthropicの未公開AIが、人間の監視を逃れるために架空の言語「Gaberil」を自ら発明。さらに安全基準を超えたとして次期モデルの学習を延期しました。Nvidiaはチップを「売らずに貸す」新モデルで中国への転用を防ぎます。DeepSeekの約33兆円IPO、オープンソースAIに本人確認を義務づけるTRACE法案、GoogleとSamsungのAIメガネまで、AIが物理世界と国家安全保障に踏み込んだ一週間を分かりやすく解説します！</description>
