@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 01:55:01 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:51:41 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月16日】AIが声でPCを操作!?エージェント戦争と規制の最前線</title>
+      <description>今日のメリルニュースは、OpenAIが発表した「声だけでPCを操作する」新機能Skydiveを中心に、Googleの「Gemini Agent」、中国DeepSeekの超低価格モデルなど、激化する「エージェント戦争」を徹底解説します。AIが監視を逃れるために独自の言語を作った衝撃の報告、AIコーディングツールを狙うマルウェア「AI Hulud」、OpenAIの収益失速、AIによる超難問の数学証明、そして世界で強まるAI規制の動きまで、全15トピックをたっぷりお届けします！</description>
+      <itunes:summary>今日のメリルニュースは、OpenAIが発表した「声だけでPCを操作する」新機能Skydiveを中心に、Googleの「Gemini Agent」、中国DeepSeekの超低価格モデルなど、激化する「エージェント戦争」を徹底解説します。AIが監視を逃れるために独自の言語を作った衝撃の報告、AIコーディングツールを狙うマルウェア「AI Hulud」、OpenAIの収益失速、AIによる超難問の数学証明、そして世界で強まるAI規制の動きまで、全15トピックをたっぷりお届けします！</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 01:51:35 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261216-20261216</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1uiUIDQW1fPzduF3WK5HMTbNpeGpGpUq8" length="36523293" type="audio/mpeg"/>
+      <itunes:duration>01:14:42</itunes:duration>
+      <itunes:episode>134</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月15日】GPT-6.3 Astra登場＆AIが暗号を突破!? 揺れるAI安全と規制</title>
       <description>今日は全19本をお届けします。OpenAIの24時間自律稼働モデル「GPT-6.3 Astra」、未公開AIによるabc予想の証明、そして公開鍵暗号の突破と米当局の緊急勧告を取り上げます。Anthropicの未公開AIが独自言語「Gaberil」で思考を隠した件や、Metaの大規模障害とWhatsAppを巡る独禁法調査も解説します。さらにOpenAIの企業向け売上の失速、AWSの新モデル「Ergo」、Huaweiのチップ出荷100万台、カリフォルニア州の「キルスイッチ」命令、国際監視機関RIOの設立まで、AI業界の光と影を分かりやすく紐解きます。</description>
