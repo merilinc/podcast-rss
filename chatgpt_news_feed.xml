@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 01:59:09 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:54:11 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月16日】OpenAIが自己改善AIを封印？規制提案と数学証明の衝撃</title>
+      <description>今日はOpenAI関連の13本のニュースをまとめてお届けします。AIが自分で次のAIを作る「再帰的自己改善」をOpenAIが放棄した理由、アルトマンCEOによる連邦AI規制機関の提案、そして内部モデルが「ビール予想」の証明を主張した話題を詳しく解説します。さらに上海での子会社設立と謎のデバイス「Dots」、AIにネットショップを任せたら全15社が赤字になった実験、Googleの「Gemini Agent」無料化、DeepSeekの新モデル、Cloudflareの小型AIまで。AIの安全性と、実用化をめぐる競争の両方がわかる回です。</description>
+      <itunes:summary>今日はOpenAI関連の13本のニュースをまとめてお届けします。AIが自分で次のAIを作る「再帰的自己改善」をOpenAIが放棄した理由、アルトマンCEOによる連邦AI規制機関の提案、そして内部モデルが「ビール予想」の証明を主張した話題を詳しく解説します。さらに上海での子会社設立と謎のデバイス「Dots」、AIにネットショップを任せたら全15社が赤字になった実験、Googleの「Gemini Agent」無料化、DeepSeekの新モデル、Cloudflareの小型AIまで。AIの安全性と、実用化をめぐる競争の両方がわかる回です。</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 01:54:06 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261216-20261216</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1oPKLgs2G52nPcqlM5d9j3DhyRDrLuPFb" length="31651845" type="audio/mpeg"/>
+      <itunes:duration>01:04:13</itunes:duration>
+      <itunes:episode>255</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月15日】GPT-6.3 Astra登場！OpenAI逆襲と試練の一週間</title>
       <description>OpenAIの新フラッグシップ「GPT-6.3 Astra」が登場しました。最大24時間の自律作業モードや動画・音声の直接理解に加え、コーディングコストを73%削減したベンチマーク結果も話題です。一方で、法人向け売上の42%未達報道、ハッキングリスクの顕在化、Jony Ive氏と開発中のAIデバイスの延期、テキサスの巨大データセンター計画、リーマン予想の「AI証明」、カリフォルニア州の「キルスイッチ」行政命令など、気になるニュースが続いています。全20トピックをたっぷり解説します！</description>
