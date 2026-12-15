@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 01:49:55 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:55:38 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月16日】AI検索の死角！GA4計測漏れ75%と28時間スパム撃滅</title>
+      <description>今日は、検索とデジタルマーケティングの最新ニュース14本をお届けします。ChatGPTなどAI経由のアクセスの75%を「Direct」と誤分類していたGA4の計測漏れ、わずか28時間で完了したGoogleのスパムアップデート、商用キーワードの88%にAI要約が表示される現状、米国検索の65%がクリックされずに終わる「ゼロクリック検索」などを解説します。AI検索で引用されるYouTube動画の7割が再生1万回未満だった調査や、GoogleによるSerpApi再提訴も取り上げます。AI時代の新しい集客の考え方がわかる回です。</description>
+      <itunes:summary>今日は、検索とデジタルマーケティングの最新ニュース14本をお届けします。ChatGPTなどAI経由のアクセスの75%を「Direct」と誤分類していたGA4の計測漏れ、わずか28時間で完了したGoogleのスパムアップデート、商用キーワードの88%にAI要約が表示される現状、米国検索の65%がクリックされずに終わる「ゼロクリック検索」などを解説します。AI検索で引用されるYouTube動画の7割が再生1万回未満だった調査や、GoogleによるSerpApi再提訴も取り上げます。AI時代の新しい集客の考え方がわかる回です。</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 01:55:34 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261216-20261216</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1lrv77wbEHVzzONe-5JXywRuhvM6QV8Yp" length="32895093" type="audio/mpeg"/>
+      <itunes:duration>01:07:07</itunes:duration>
+      <itunes:episode>211</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月15日】見えないAI流入「ダークAIトラフィック」とGoogleのジレンマ</title>
       <description>ChatGPTやClaudeから自社サイトに来た人が、アクセス解析では「どこから来たか分からない」状態になっています。今日は、この「ダークAIトラフィック」の正体と、データに頼りすぎることで有望な施策を打ち切ってしまうリスクを解説します。さらに、Alphabetの決算で表面化した「AI Modeが検索広告を圧迫する」というジレンマと、サイトへの流入より「AIに推薦されること」を重視する新しいSEOの考え方も紹介。マーケター必聴の回です！</description>
