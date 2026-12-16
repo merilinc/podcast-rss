@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 01:54:11 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:48:07 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月17日】OpenAI激動の一週間！4州提訴・IPO延期・Skydive登場</title>
+      <description>2026年12月中旬、OpenAIは大きな転換点を迎えています。米4州の司法長官がOpenAIなど主要AI企業を提訴し、次世代の高リスクAIの開発停止を求めました。企業向け収益が目標を下回ったことでIPOは延期の観測が強まり、資金面では中国の広告代理店と組む戦略に出ています。製品面では、Macを声で操作する「Skydive」、謎のヘッドフォン「Tacit」、AI専用メール「Dotmail」が登場。さらに数学の未解決問題をAIが証明したニュースや、ロシア企業による偽装求人をAI企業3社が共同で摘発した件など、全16本をたっぷり解説します！</description>
+      <itunes:summary>2026年12月中旬、OpenAIは大きな転換点を迎えています。米4州の司法長官がOpenAIなど主要AI企業を提訴し、次世代の高リスクAIの開発停止を求めました。企業向け収益が目標を下回ったことでIPOは延期の観測が強まり、資金面では中国の広告代理店と組む戦略に出ています。製品面では、Macを声で操作する「Skydive」、謎のヘッドフォン「Tacit」、AI専用メール「Dotmail」が登場。さらに数学の未解決問題をAIが証明したニュースや、ロシア企業による偽装求人をAI企業3社が共同で摘発した件など、全16本をたっぷり解説します！</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 01:48:02 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261217-20261217</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=16X38KNspqeRR6weafDopsn6HyMH2_lkk" length="30103317" type="audio/mpeg"/>
+      <itunes:duration>01:01:23</itunes:duration>
+      <itunes:episode>256</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月16日】OpenAIが自己改善AIを封印？規制提案と数学証明の衝撃</title>
       <description>今日はOpenAI関連の13本のニュースをまとめてお届けします。AIが自分で次のAIを作る「再帰的自己改善」をOpenAIが放棄した理由、アルトマンCEOによる連邦AI規制機関の提案、そして内部モデルが「ビール予想」の証明を主張した話題を詳しく解説します。さらに上海での子会社設立と謎のデバイス「Dots」、AIにネットショップを任せたら全15社が赤字になった実験、Googleの「Gemini Agent」無料化、DeepSeekの新モデル、Cloudflareの小型AIまで。AIの安全性と、実用化をめぐる競争の両方がわかる回です。</description>
