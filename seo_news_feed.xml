@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 01:55:38 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:44:10 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月17日】ゼロクリック65%時代へ！GA4がAI検索を計測開始</title>
+      <description>今日はSEOとデジタル広告の大転換点を一気に解説します。GA4にAI検索のクリックを測れる「生成AIレポート」が正式公開され、AI Overviewsはアフィリエイト系の比較記事を引用しなくなりました。米国の検索の約65%がクリックなしで終わり、B2BのAI回答の55%がYouTube動画を引用しているという調査も出ています。BingのAI利用設定、Googleの検索プロフィール、AI Max、Merchant Center、検索広告の仕様変更まで、全11本のニュースをお届けします。</description>
+      <itunes:summary>今日はSEOとデジタル広告の大転換点を一気に解説します。GA4にAI検索のクリックを測れる「生成AIレポート」が正式公開され、AI Overviewsはアフィリエイト系の比較記事を引用しなくなりました。米国の検索の約65%がクリックなしで終わり、B2BのAI回答の55%がYouTube動画を引用しているという調査も出ています。BingのAI利用設定、Googleの検索プロフィール、AI Max、Merchant Center、検索広告の仕様変更まで、全11本のニュースをお届けします。</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 01:44:05 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261217-20261217</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1gj9F3q78F2G11dWAO6DjwQI25UbvXRgH" length="26652573" type="audio/mpeg"/>
+      <itunes:duration>54:11</itunes:duration>
+      <itunes:episode>212</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月16日】AI検索の死角！GA4計測漏れ75%と28時間スパム撃滅</title>
       <description>今日は、検索とデジタルマーケティングの最新ニュース14本をお届けします。ChatGPTなどAI経由のアクセスの75%を「Direct」と誤分類していたGA4の計測漏れ、わずか28時間で完了したGoogleのスパムアップデート、商用キーワードの88%にAI要約が表示される現状、米国検索の65%がクリックされずに終わる「ゼロクリック検索」などを解説します。AI検索で引用されるYouTube動画の7割が再生1万回未満だった調査や、GoogleによるSerpApi再提訴も取り上げます。AI時代の新しい集客の考え方がわかる回です。</description>
