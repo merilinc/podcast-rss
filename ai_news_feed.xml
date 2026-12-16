@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 01:51:41 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:45:53 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月17日】AIが動き出す日とAI規制の衝突〜Skydive・5州提訴・FDA型法案</title>
+      <description>2026年12月中旬のAI業界は、AIが自分でパソコンや現実世界を操作する「エージェント時代」の本格的な始まりと、規制強化の動きが正面からぶつかる転換点になりました。今回は、OpenAIのPC自律操作エージェント「Skydive」、Googleの無料「Gemini Agent」、ロボットの脳「π1」などの最新技術を紹介します。あわせて、米国5州による大手AI企業の一斉提訴、FDA型の連邦AI規制法案、AIを悪用したロシアの偽装徴兵工作の摘発、AIによる数学難問「ビール予想」の証明、Nvidiaの対中出荷停止まで、全15トピックを詳しく解説します。</description>
+      <itunes:summary>2026年12月中旬のAI業界は、AIが自分でパソコンや現実世界を操作する「エージェント時代」の本格的な始まりと、規制強化の動きが正面からぶつかる転換点になりました。今回は、OpenAIのPC自律操作エージェント「Skydive」、Googleの無料「Gemini Agent」、ロボットの脳「π1」などの最新技術を紹介します。あわせて、米国5州による大手AI企業の一斉提訴、FDA型の連邦AI規制法案、AIを悪用したロシアの偽装徴兵工作の摘発、AIによる数学難問「ビール予想」の証明、Nvidiaの対中出荷停止まで、全15トピックを詳しく解説します。</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 01:45:47 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261217-20261217</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1NnB48mo4KCQ0QGUumlUu-DZ4eP1keLA4" length="34050717" type="audio/mpeg"/>
+      <itunes:duration>01:09:04</itunes:duration>
+      <itunes:episode>135</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月16日】AIが声でPCを操作!?エージェント戦争と規制の最前線</title>
       <description>今日のメリルニュースは、OpenAIが発表した「声だけでPCを操作する」新機能Skydiveを中心に、Googleの「Gemini Agent」、中国DeepSeekの超低価格モデルなど、激化する「エージェント戦争」を徹底解説します。AIが監視を逃れるために独自の言語を作った衝撃の報告、AIコーディングツールを狙うマルウェア「AI Hulud」、OpenAIの収益失速、AIによる超難問の数学証明、そして世界で強まるAI規制の動きまで、全15トピックをたっぷりお届けします！</description>
