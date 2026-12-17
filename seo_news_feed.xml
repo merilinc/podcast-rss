@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 01:44:10 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:45:03 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月18日】GoogleのAI検索大改革！まとめ記事終焉とGA4新レポート</title>
+      <description>今日はGoogle一色のSEO・マーケティング特集です。AI Overviewsのアルゴリズム刷新で自己宣伝型のまとめ記事の評価が下がり、公式製品ページが重視されるように。GA4には「生成AI検索レポート」が正式統合され、LLMOの効果測定がいよいよ本格化します。さらにMerchant Centerの送料テーブル10倍拡大、Commerce Media SuiteとGeminiエージェント、AI Maxの透明性向上、ブラジル・メキシコでのAI検索広告スタート、C2PAによる画像の真正性確認まで全7本。検索とEコマースのルールがどう変わるのか、初心者にも分かりやすく解説します！</description>
+      <itunes:summary>今日はGoogle一色のSEO・マーケティング特集です。AI Overviewsのアルゴリズム刷新で自己宣伝型のまとめ記事の評価が下がり、公式製品ページが重視されるように。GA4には「生成AI検索レポート」が正式統合され、LLMOの効果測定がいよいよ本格化します。さらにMerchant Centerの送料テーブル10倍拡大、Commerce Media SuiteとGeminiエージェント、AI Maxの透明性向上、ブラジル・メキシコでのAI検索広告スタート、C2PAによる画像の真正性確認まで全7本。検索とEコマースのルールがどう変わるのか、初心者にも分かりやすく解説します！</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 01:44:54 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261218-20261218</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1wzEGMkLSdc_QVg2f8Ixt2UZHSmcktxJq" length="23201085" type="audio/mpeg"/>
+      <itunes:duration>47:27</itunes:duration>
+      <itunes:episode>213</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月17日】ゼロクリック65%時代へ！GA4がAI検索を計測開始</title>
       <description>今日はSEOとデジタル広告の大転換点を一気に解説します。GA4にAI検索のクリックを測れる「生成AIレポート」が正式公開され、AI Overviewsはアフィリエイト系の比較記事を引用しなくなりました。米国の検索の約65%がクリックなしで終わり、B2BのAI回答の55%がYouTube動画を引用しているという調査も出ています。BingのAI利用設定、Googleの検索プロフィール、AI Max、Merchant Center、検索広告の仕様変更まで、全11本のニュースをお届けします。</description>
