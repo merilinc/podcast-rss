@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 01:48:07 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:45:59 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月18日】OpenAI激震の一週間！4州提訴・集団訴訟・融資難航</title>
+      <description>2026年12月中旬、OpenAIをめぐる大ニュースが一気に飛び込んできました。米4州の法務長官が先端AI開発を「超危険活動」と位置づけて提訴し、Newsweek主導の出版社集団訴訟も始まりました。さらに、ChatGPTのメモリ機能が健康や給与などの機微情報を無断で保存していた問題、IPOを見据えた融資交渉の難航も報じられています。その一方で、AIエージェント認証「Web Bot Auth」、Jony Ive氏と開発中のドーナツ型AIスピーカー、10億ドル規模のサイバー防衛支援「Daybreak」、旧APIモデルの退役など、攻めの動きも続いています。全9本を、背景・業界の関係・技術・過去事例との比較という4つの視点から徹底解説します！</description>
+      <itunes:summary>2026年12月中旬、OpenAIをめぐる大ニュースが一気に飛び込んできました。米4州の法務長官が先端AI開発を「超危険活動」と位置づけて提訴し、Newsweek主導の出版社集団訴訟も始まりました。さらに、ChatGPTのメモリ機能が健康や給与などの機微情報を無断で保存していた問題、IPOを見据えた融資交渉の難航も報じられています。その一方で、AIエージェント認証「Web Bot Auth」、Jony Ive氏と開発中のドーナツ型AIスピーカー、10億ドル規模のサイバー防衛支援「Daybreak」、旧APIモデルの退役など、攻めの動きも続いています。全9本を、背景・業界の関係・技術・過去事例との比較という4つの視点から徹底解説します！</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 01:45:54 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261218-20261218</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1tewriJrk5-56YN4Xu334KEqDiEZIfTt_" length="30687813" type="audio/mpeg"/>
+      <itunes:duration>01:02:22</itunes:duration>
+      <itunes:episode>257</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月17日】OpenAI激動の一週間！4州提訴・IPO延期・Skydive登場</title>
       <description>2026年12月中旬、OpenAIは大きな転換点を迎えています。米4州の司法長官がOpenAIなど主要AI企業を提訴し、次世代の高リスクAIの開発停止を求めました。企業向け収益が目標を下回ったことでIPOは延期の観測が強まり、資金面では中国の広告代理店と組む戦略に出ています。製品面では、Macを声で操作する「Skydive」、謎のヘッドフォン「Tacit」、AI専用メール「Dotmail」が登場。さらに数学の未解決問題をAIが証明したニュースや、ロシア企業による偽装求人をAI企業3社が共同で摘発した件など、全16本をたっぷり解説します！</description>
