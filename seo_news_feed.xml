@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 01:43:28 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:41:58 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月20日】Google検索に「3ページの壁」出現＆AI検索への反発が拡大</title>
+      <description>今日はSEOとAI検索の大きな動きを10本まとめて解説します。Googleが未ログインユーザーに「3ページ閲覧制限」を導入し、順位計測ツール業界で大規模な障害が起きました。SerpApiへの訴訟取り下げと「技術で止める」戦略への転換、名物社員マーティン・スプリット氏の退職、品質評価ガイドラインでの「偽の更新日」対策も取り上げます。さらに、EFFのAI要約ブロックツール、AI時代のrobots.txtと呼ばれる「llms.txt」、Googleの新しい音声AI、欧州のデータ規制、広告のAI自動化まで紹介します。検索の常識が変わりつつある今を、わかりやすくお伝えします！</description>
+      <itunes:summary>今日はSEOとAI検索の大きな動きを10本まとめて解説します。Googleが未ログインユーザーに「3ページ閲覧制限」を導入し、順位計測ツール業界で大規模な障害が起きました。SerpApiへの訴訟取り下げと「技術で止める」戦略への転換、名物社員マーティン・スプリット氏の退職、品質評価ガイドラインでの「偽の更新日」対策も取り上げます。さらに、EFFのAI要約ブロックツール、AI時代のrobots.txtと呼ばれる「llms.txt」、Googleの新しい音声AI、欧州のデータ規制、広告のAI自動化まで紹介します。検索の常識が変わりつつある今を、わかりやすくお伝えします！</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 01:41:55 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261220-20261220</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1RVX0WA-ZtIH5Z-Xq0bTXpOG6bFTtGyd3" length="27588093" type="audio/mpeg"/>
+      <itunes:duration>56:13</itunes:duration>
+      <itunes:episode>215</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月19日】Google検索ログイン必須化の衝撃とAI検索の新ルール</title>
       <description>今回はSEO・検索業界に地殻変動が起きた3日間を特集します。Google検索のPC版で30件目以降の閲覧にログインが必須になり、順位計測ツールが大打撃を受けました。さらにSerpApi訴訟の突然の取り下げ、名物社員Martin Splitt氏の退社、子どものAI利用をめぐる10億ドル（約1,500億円）の和解金、GA4の生成AIレポート、Bingの「AI学習オプトアウト」、AI検索広告の海外展開まで、全17トピックを専門用語も含めてわかりやすく解説します。マーケターはもちろん、検索の今を知りたいすべての方におすすめです！</description>
