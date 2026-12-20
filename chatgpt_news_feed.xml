@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 01:44:10 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:47:41 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月21日】OpenAI激動の一日！マーケ参入と安全性の課題</title>
+      <description>2026年12月18日、OpenAIにとってまさに「光と影」が交錯する一日となりました。今回は、マーケティング部門を丸ごと支援する「ChatGPT for Marketing」の登場、PCを自分で操作するAI「Skydive」のWindows版展開、ChatGPTの画面統合とIntel製Macのサポート終了について解説します。その一方で、2時間超のAPI大規模障害、AIの判断を人間が追いきれないという内部レポート、元従業員による安全管理の告発も相次ぎました。AIの進化と、その安全をどう守るのかを一緒に考えます。</description>
+      <itunes:summary>2026年12月18日、OpenAIにとってまさに「光と影」が交錯する一日となりました。今回は、マーケティング部門を丸ごと支援する「ChatGPT for Marketing」の登場、PCを自分で操作するAI「Skydive」のWindows版展開、ChatGPTの画面統合とIntel製Macのサポート終了について解説します。その一方で、2時間超のAPI大規模障害、AIの判断を人間が追いきれないという内部レポート、元従業員による安全管理の告発も相次ぎました。AIの進化と、その安全をどう守るのかを一緒に考えます。</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 01:47:36 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261221-20261221</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1BJdWbkdko5qynANKM5li1piU3iGCctQb" length="25749525" type="audio/mpeg"/>
+      <itunes:duration>52:11</itunes:duration>
+      <itunes:episode>260</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月20日】OpenAI怒涛の新機能ラッシュ！GPT-Live-1.2と企業価値130兆円の衝撃</title>
       <description>今日は、OpenAIが12月17日〜19日に発表したニュースを20本まとめてお届けします。目玉は、カメラ映像と音声を同時に処理して人間のように会話する「GPT-Live-1.2」です。開発者向けAPIの新パラメータ、無料版向け「Quip」、ChatGPTのUI統合と利用枠の合算化も取り上げます。さらに、マーケティング特化版とAdobeとの提携、AIが買い物を代行するための新規格「x401」、ソウルの体験施設、Apple Watch単独アプリ、2時間の障害、推定企業価値130兆円と2027年IPO構想まで、背景や競合との比較も交えてわかりやすく解説します。</description>
