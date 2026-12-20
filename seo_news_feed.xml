@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 01:41:58 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:46:08 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月21日】Google「30位の壁」でSEO激震！AI検索は一次情報の時代へ</title>
+      <description>Googleが検索結果31位以降にログインを要求する「サインインの壁」を導入し、順位計測ツール業界が大混乱。DataForSEOやKeyword.comの撤退、AccuRankerの回避策、SerpApi訴訟の取り下げまで一気に解説します。さらに、AI Overviewsでは自己宣伝型の「まとめ記事」が排除され、公式ページへのリンクが12%から45%に急増。異例の1月コアアップデート予告、偽の日付への厳罰化、Vibe-Codingサイトの表示速度問題、Martin Splitt氏の退社など全17トピックをお届けします。SEO担当者も一般の方も必聴です！</description>
+      <itunes:summary>Googleが検索結果31位以降にログインを要求する「サインインの壁」を導入し、順位計測ツール業界が大混乱。DataForSEOやKeyword.comの撤退、AccuRankerの回避策、SerpApi訴訟の取り下げまで一気に解説します。さらに、AI Overviewsでは自己宣伝型の「まとめ記事」が排除され、公式ページへのリンクが12%から45%に急増。異例の1月コアアップデート予告、偽の日付への厳罰化、Vibe-Codingサイトの表示速度問題、Martin Splitt氏の退社など全17トピックをお届けします。SEO担当者も一般の方も必聴です！</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 01:46:02 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261221-20261221</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1IYFz9ArczpeOJLI2zgwrABwwtHpJBqiN" length="28044813" type="audio/mpeg"/>
+      <itunes:duration>57:20</itunes:duration>
+      <itunes:episode>216</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月20日】Google検索に「3ページの壁」出現＆AI検索への反発が拡大</title>
       <description>今日はSEOとAI検索の大きな動きを10本まとめて解説します。Googleが未ログインユーザーに「3ページ閲覧制限」を導入し、順位計測ツール業界で大規模な障害が起きました。SerpApiへの訴訟取り下げと「技術で止める」戦略への転換、名物社員マーティン・スプリット氏の退職、品質評価ガイドラインでの「偽の更新日」対策も取り上げます。さらに、EFFのAI要約ブロックツール、AI時代のrobots.txtと呼ばれる「llms.txt」、Googleの新しい音声AI、欧州のデータ規制、広告のAI自動化まで紹介します。検索の常識が変わりつつある今を、わかりやすくお伝えします！</description>
