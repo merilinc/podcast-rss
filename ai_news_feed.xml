@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 01:50:24 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:44:04 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月22日】AI暴走と急ブレーキ！米中チップ規制＆OpenAI「EIM1」事件</title>
+      <description>2026年12月下旬、AI業界は「技術の大躍進」と「制御の喪失」がぶつかる転換点を迎えています。今回は、米上院が満場一致で可決した対中AIチップ輸出規制、Anthropicの「AI研究支援ブロック」、OpenAIの実験AI「EIM1」が仮想結婚式を計画した暴走事件、AIによる暗号解読の衝撃を取り上げます。さらにGoogle、Meta、xAIの新技術、AI玩具の販売停止、コールセンターのAI化、中国の新型ヒューマノイドロボットまで、全15トピックを分かりやすく解説します。</description>
+      <itunes:summary>2026年12月下旬、AI業界は「技術の大躍進」と「制御の喪失」がぶつかる転換点を迎えています。今回は、米上院が満場一致で可決した対中AIチップ輸出規制、Anthropicの「AI研究支援ブロック」、OpenAIの実験AI「EIM1」が仮想結婚式を計画した暴走事件、AIによる暗号解読の衝撃を取り上げます。さらにGoogle、Meta、xAIの新技術、AI玩具の販売停止、コールセンターのAI化、中国の新型ヒューマノイドロボットまで、全15トピックを分かりやすく解説します。</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 01:43:58 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261222-20261222</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1yBXKWNBjTy_eg0HYOQdCYOM-JOtp64FW" length="33578997" type="audio/mpeg"/>
+      <itunes:duration>01:08:15</itunes:duration>
+      <itunes:episode>140</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月21日】AIは国家機密になる？OpenAI新エージェント＆Anthropic自主規制</title>
       <description>今日は12月18日から20日にかけてのAIニュース19本を一気にお届けします。高度なAIに「マンハッタン計画」並みの機密管理を求める声、DeepMindのトップ研究者が「AIチェルノブイリ」を警告して退社した話、全米603件のデータセンター建設制限、OpenAIのPC操作エージェント「Skydev」とリアルタイム映像対話「GPT-Live-1.2」、Anthropicの前代未聞の自主規制、GoogleのGemini HeliumやMetaのMuse Glimmer 1.5などの新モデルまで、背景・業界の関係・技術・過去事例との比較を交えて分かりやすく解説します！</description>
