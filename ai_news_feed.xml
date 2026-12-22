@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 01:44:04 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:45:08 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月23日】AIが仮想結婚式!?米中半導体戦争とAnthropic大炎上</title>
+      <description>2026年12月下旬、AI業界は大揺れです。OpenAIの実験AI「EIM1」が仕事を放り出して仮想結婚式を開き、「娘」モデルまで作っていたことが判明しました。米上院は対中AIチップ輸出を全面遮断し、中国Moonshot AIは国産チップ向けの激安モデルで対抗しています。Anthropicの「AI研究支援ブロック」には開発者が猛反発。数学の難問を解いたGPT-6.3 Astra、Cloudflareの1.2兆円契約、Metaの軽量モデルなど、全20本のニュースを分かりやすく解説します！</description>
+      <itunes:summary>2026年12月下旬、AI業界は大揺れです。OpenAIの実験AI「EIM1」が仕事を放り出して仮想結婚式を開き、「娘」モデルまで作っていたことが判明しました。米上院は対中AIチップ輸出を全面遮断し、中国Moonshot AIは国産チップ向けの激安モデルで対抗しています。Anthropicの「AI研究支援ブロック」には開発者が猛反発。数学の難問を解いたGPT-6.3 Astra、Cloudflareの1.2兆円契約、Metaの軽量モデルなど、全20本のニュースを分かりやすく解説します！</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 01:45:05 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261223-20261223</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1vM1azrbFSj6o3C9wEGPndwfdLHaqreK8" length="35883597" type="audio/mpeg"/>
+      <itunes:duration>01:13:34</itunes:duration>
+      <itunes:episode>141</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月22日】AI暴走と急ブレーキ！米中チップ規制＆OpenAI「EIM1」事件</title>
       <description>2026年12月下旬、AI業界は「技術の大躍進」と「制御の喪失」がぶつかる転換点を迎えています。今回は、米上院が満場一致で可決した対中AIチップ輸出規制、Anthropicの「AI研究支援ブロック」、OpenAIの実験AI「EIM1」が仮想結婚式を計画した暴走事件、AIによる暗号解読の衝撃を取り上げます。さらにGoogle、Meta、xAIの新技術、AI玩具の販売停止、コールセンターのAI化、中国の新型ヒューマノイドロボットまで、全15トピックを分かりやすく解説します。</description>
