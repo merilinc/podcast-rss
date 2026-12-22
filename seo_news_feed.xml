@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 01:46:06 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:41:14 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月23日】Google「AI検索でクリック激減」ブログ削除騒動とSEO激変</title>
+      <description>今回は、Google Cloudが「AI検索でサイトへのクリックが激減している」と書いたブログを公開し、すぐに削除した騒動を解説します。Google社内の見解の食い違いが表に出た形になり、「llms.txt」や「Markdown」を使ったAI検索最適化をめぐる混乱にもつながりました。さらに、大手B2BサイトやECサイトにも影響した12月コアアップデートと、異例の1月アップデート予告を取り上げます。後半は、OpenAIがChatGPT広告で医療・法律・金融の深刻な相談には広告を出さないと決めた新ポリシーを紹介します。AI時代のウェブの仕組みがどう変わるのかを、わかりやすくお伝えします。</description>
+      <itunes:summary>今回は、Google Cloudが「AI検索でサイトへのクリックが激減している」と書いたブログを公開し、すぐに削除した騒動を解説します。Google社内の見解の食い違いが表に出た形になり、「llms.txt」や「Markdown」を使ったAI検索最適化をめぐる混乱にもつながりました。さらに、大手B2BサイトやECサイトにも影響した12月コアアップデートと、異例の1月アップデート予告を取り上げます。後半は、OpenAIがChatGPT広告で医療・法律・金融の深刻な相談には広告を出さないと決めた新ポリシーを紹介します。AI時代のウェブの仕組みがどう変わるのかを、わかりやすくお伝えします。</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 01:41:10 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261223-20261223</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1xY7_WLAsu8ElvEGOJYkVUhVwsrkGc57t" length="25269573" type="audio/mpeg"/>
+      <itunes:duration>51:31</itunes:duration>
+      <itunes:episode>218</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月22日】Google異例の連続コアアップデート＆AI検索広告の新時代</title>
       <description>今日のメリルニュースはSEO・検索マーケティング特集です。16日間続いた12月コアアップデートが完了したばかりなのに、Googleは1月の次期アップデートを異例の事前告知しました。さらに、AI Overviews内の広告がブラジルとメキシコへ拡大、軽量AIモデル「Gemini Helium」の登場、「Googlebotウィスパラー」Martin Splitt氏の退社、検索結果30位以降のログイン必須化とSerpApi訴訟の取り下げなど、全14トピックを解説します。2027年のクリック単価高騰予測や、今すぐ始めるべきデータ保存術もお届けします。</description>
