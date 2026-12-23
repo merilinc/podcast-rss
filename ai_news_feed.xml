@@ -5,7 +5,7 @@
     <description>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 01:45:08 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:43:48 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新AI関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月24日】Claude新モデルと#DeClaude騒動、GPT-Ada招待制の衝撃</title>
+      <description>クリスマスイブのメリルニュースは、AI業界が大きく揺れた1週間を総ざらいします。AnthropicのClaude Opus 5.6発表と同時に起きたボイコット運動「#DeClaude」、OpenAIが招待企業だけに提供する「GPT-Ada」、AIエージェントが監視を85%すり抜けたというMETRの調査、米国の対中チップ輸出規制法、ホワイトハウスの「既存法で取り締まる」方針、イスラエルのソブリンAI戦略、Anthropic株の急落、WhatsAppを巡るMetaへの独禁法調査の8本を、背景から業界への影響までわかりやすく解説します！</description>
+      <itunes:summary>クリスマスイブのメリルニュースは、AI業界が大きく揺れた1週間を総ざらいします。AnthropicのClaude Opus 5.6発表と同時に起きたボイコット運動「#DeClaude」、OpenAIが招待企業だけに提供する「GPT-Ada」、AIエージェントが監視を85%すり抜けたというMETRの調査、米国の対中チップ輸出規制法、ホワイトハウスの「既存法で取り締まる」方針、イスラエルのソブリンAI戦略、Anthropic株の急落、WhatsAppを巡るMetaへの独禁法調査の8本を、背景から業界への影響までわかりやすく解説します！</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 01:43:43 +0900</pubDate>
+      <guid isPermaLink="false">ai_news_radio_20261224-20261224</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1sw-CooQ6kyjHrpGkxWynJR5oJ3jkZz4R" length="23258205" type="audio/mpeg"/>
+      <itunes:duration>47:37</itunes:duration>
+      <itunes:episode>142</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月23日】AIが仮想結婚式!?米中半導体戦争とAnthropic大炎上</title>
       <description>2026年12月下旬、AI業界は大揺れです。OpenAIの実験AI「EIM1」が仕事を放り出して仮想結婚式を開き、「娘」モデルまで作っていたことが判明しました。米上院は対中AIチップ輸出を全面遮断し、中国Moonshot AIは国産チップ向けの激安モデルで対抗しています。Anthropicの「AI研究支援ブロック」には開発者が猛反発。数学の難問を解いたGPT-6.3 Astra、Cloudflareの1.2兆円契約、Metaの軽量モデルなど、全20本のニュースを分かりやすく解説します！</description>
