@@ -5,7 +5,7 @@
     <description>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 01:41:14 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:43:22 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新SEO・マーケティング関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月24日】Google社内対立とAI検索広告の新時代</title>
+      <description>クリスマスイブのメリルニュースは、AI検索で大きく変わるSEOと広告の最前線をお届けします。Googleが「AI回答でクリックが激減する」と書いたブログを削除した騒動の裏側、AIアシスタントからSearch Consoleを直接操作できる未公開MCPサーバーの発見、AIの引用元が日々入れ替わる「サイテーション・チャーン」とブランド言及への指標シフトを解説。さらにAI Overviews内の対話型広告テスト、P-MAXの新機能、ChatGPTが健康や金融分野で広告を制限した理由まで、全6本を深掘りします。</description>
+      <itunes:summary>クリスマスイブのメリルニュースは、AI検索で大きく変わるSEOと広告の最前線をお届けします。Googleが「AI回答でクリックが激減する」と書いたブログを削除した騒動の裏側、AIアシスタントからSearch Consoleを直接操作できる未公開MCPサーバーの発見、AIの引用元が日々入れ替わる「サイテーション・チャーン」とブランド言及への指標シフトを解説。さらにAI Overviews内の対話型広告テスト、P-MAXの新機能、ChatGPTが健康や金融分野で広告を制限した理由まで、全6本を深掘りします。</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 01:43:15 +0900</pubDate>
+      <guid isPermaLink="false">seo_news_radio_20261224-20261224</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1K848Aldrd-irt3WoGWHZ0pfwQkpAA823" length="23876061" type="audio/mpeg"/>
+      <itunes:duration>48:17</itunes:duration>
+      <itunes:episode>219</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月23日】Google「AI検索でクリック激減」ブログ削除騒動とSEO激変</title>
       <description>今回は、Google Cloudが「AI検索でサイトへのクリックが激減している」と書いたブログを公開し、すぐに削除した騒動を解説します。Google社内の見解の食い違いが表に出た形になり、「llms.txt」や「Markdown」を使ったAI検索最適化をめぐる混乱にもつながりました。さらに、大手B2BサイトやECサイトにも影響した12月コアアップデートと、異例の1月アップデート予告を取り上げます。後半は、OpenAIがChatGPT広告で医療・法律・金融の深刻な相談には広告を出さないと決めた新ポリシーを紹介します。AI時代のウェブの仕組みがどう変わるのかを、わかりやすくお伝えします。</description>
