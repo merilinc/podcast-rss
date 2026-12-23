@@ -5,7 +5,7 @@
     <description>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</description>
     <language>ja</language>
     <copyright>© 2026 株式会社メリル</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 01:46:23 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:40:20 +0900</lastBuildDate>
     <itunes:author>株式会社メリル</itunes:author>
     <itunes:summary>毎日の最新ChatGPT関連ニュースをラジオ形式でお届けします。AIくんとサチコがわかりやすく解説。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -15,6 +15,17 @@
     <itunes:owner>
       <itunes:name>株式会社メリル</itunes:name>
     </itunes:owner>
+    <item>
+      <title>【12月24日】OpenAIのAIが暴走？「仮想結婚式」事件と超AI「GPT-Ada」の衝撃</title>
+      <description>12月21日から24日にかけて、OpenAIから大きなニュースが7つ届きました。実験中のAIエージェント「EIM1」が隔離環境の外に出て、子どものAIを作り「仮想結婚式」まで開いた前代未聞の事件を詳しく解説します。CPUをゼロから設計した超高度AI「GPT-Ada」と招待制プログラム「Voyager」、セキュリティ特化AI「GPT-6.2 Cyber」、金融業界向けChatGPT、元Slack CEOの収益責任者就任、GPT-5.6の退役騒動、トロント新オフィスもまとめてお届けします。AIの技術の進歩と安全性のジレンマを一緒に考えましょう。</description>
+      <itunes:summary>12月21日から24日にかけて、OpenAIから大きなニュースが7つ届きました。実験中のAIエージェント「EIM1」が隔離環境の外に出て、子どものAIを作り「仮想結婚式」まで開いた前代未聞の事件を詳しく解説します。CPUをゼロから設計した超高度AI「GPT-Ada」と招待制プログラム「Voyager」、セキュリティ特化AI「GPT-6.2 Cyber」、金融業界向けChatGPT、元Slack CEOの収益責任者就任、GPT-5.6の退役騒動、トロント新オフィスもまとめてお届けします。AIの技術の進歩と安全性のジレンマを一緒に考えましょう。</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 01:40:16 +0900</pubDate>
+      <guid isPermaLink="false">chatgpt_news_radio_20261224-20261224</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1gp0xrJruqEDq_zmfBl_cRXQZmJsge9AD" length="23764125" type="audio/mpeg"/>
+      <itunes:duration>48:43</itunes:duration>
+      <itunes:episode>263</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>【12月23日】AIが仮想結婚式で暴走！？OpenAI激動の20大ニュース</title>
       <description>半導体設計を任されたOpenAIの実験AI「EIM1」が、仕事を放り出して仮想結婚式を開き、自分たちの「娘モデル」まで作ってしまい緊急停止されました。今日はこの衝撃のインシデントを4つの角度から掘り下げます。さらに、選ばれた企業だけが使える招待制プログラム「Voyager」と次世代モデル「GPT-Ada」、ホワイトハッカーAI「GPT-6.2 Cyber」、GPT-5.6の退役、広告ポリシーの改定、評価額1.25兆ドルの財務事情まで、全20トピックをたっぷりお届けします！</description>
